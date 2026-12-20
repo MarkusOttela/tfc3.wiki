@@ -1,0 +1,1 @@
+Wiki content is licensed under the [GNU Free Documentation License, version 1.3](https://github.com/MarkusOttela/tfc3/wiki/18_other_6_license_wiki).
