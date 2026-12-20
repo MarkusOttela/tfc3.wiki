@@ -55,13 +55,11 @@ Hardware Data Diode<Br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Perfboard version](16_data_diode_building_2_perfboard) (Advanced)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[PCB version](16_data_diode_building_3_pcb) (Easy)
 
-How to use<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Installation](17_installation_1_hw_isolated)<br>
+Installation<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Hardware-isolated configuration](17_installation_1_hw_isolated)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Qubes-isolated configuration](17_installation_2_qubes_isolated)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Local Testing configuration](17_installation_3_local_testing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[NixOS installation](17_installation_5_nixos)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Master password setup](1_master_password_1_create)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Local key setup](2_local_key_1_setup)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Onion Service setup](3_relay_setup)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[X448 key exchange](6_public_key_0_exchange)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Pre-shared keys](7_psk_1_overview)<br>
 
+[How to use](How-to-use)<br>
 [Update Log](18_other_4_update_log)<br>
