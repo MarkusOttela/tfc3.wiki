@@ -1,5 +1,4 @@
-[Home](Home)
-
+[Home](Home)<br/>
 [FAQ](18_other_1_faq)<br/>
 [Comparison table](18_other_3_comparison_table)
 
@@ -7,7 +6,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;• [What TFC Protects From](0_threat_model_2_protections)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;• [Attacks Against TFC](0_threat_model_3_attacks)<br/>
 
-[Security Design](15_security_design_1_security_design)
+[**Security Design**](15_security_design_1_security_design)
 
 **Hardware Data Diode**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;• [Breadboard version](16_data_diode_building_1_breadboard)<br/>
@@ -20,7 +19,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;• [Qubes-isolated configuration](17_installation_2_qubes_isolated)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;• [Local Testing configuration](17_installation_3_local_testing)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;• [NixOS installation](17_installation_5_nixos)
-<br/><br/>
 
 [**How to use**](How-to-use)
 
