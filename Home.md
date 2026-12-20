@@ -52,8 +52,8 @@ Threat Model<br>
 
 Hardware Data Diode<Br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Breadboard version](16_data_diode_building_1_breadboard) (Easy)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Perfboard version](16_data_diode_building_2_perfboard) (Intermediate)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[PCB version](16_data_diode_building_3_pcb) (Advanced)
+&nbsp;&nbsp;&nbsp;&nbsp;[Perfboard version](16_data_diode_building_2_perfboard) (Advanced)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[PCB version](16_data_diode_building_3_pcb) (Easy)
 
 How to use<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Installation](17_installation_1_hw_isolated)<br>
