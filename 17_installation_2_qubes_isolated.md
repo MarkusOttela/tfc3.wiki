@@ -88,7 +88,7 @@ For each TFC VM in `Start Menu` → `Apps`, click `Xfce Terminal`. This launches
 > [!Warning]
 > Double-check that you copied the correct command into each terminal. This saves time in case you made a mistake and will need to recreate the VM.
 
- Once you've verified the command, you can press <kbd>Enter</kbd> in each terminal to start the installation for that VM. The rest of the installation is fully automatic and the installer will notify you when the installation completes. You can then close the installer by focusing the VM and hitting any key.
+ Once you've verified the command, you can press <kbd>Enter</kbd> in each terminal to start the installation for that VM. The rest of the installation is fully automatic and the installer will notify you when the installation completes. You can then close the installer by focusing the VM and hitting any key and press e.g. <kbd>Ctrl</kbd> + <kbd>D</kbd> to close the terminal.
 
 ### 7. Create dom0 policy files
 
@@ -102,37 +102,22 @@ and type these two commands into dom0's terminal. These commands set the policie
     echo "tfc.NetworkerDestination * TFC-Networker TFC-Destination allow" > /etc/qubes/policy.d/30-tfc-nd.policy
 
 
-### 8. Disable network from Source and Destination VM
+### 8. Set VM settings and launchers
 
 > [!Warning]
 > Do not proceed to this step until installation has completed on `TFC-Source` and `TFC-Destination` VMs.
 
-**8.1** Open `Qube Manager` via `Start Menu` → `⛭-menu` → `Qubes Tools` → `Qube Manager`.
+**8.1** `Qube Manager` via `Start Menu` → `⛭-menu` → `Qubes Tools` → `Qube Manager`.
 
-**8.2** Repeat following steps for both `TFC-Source` and `TFC-Destination` VMs:
+**8.2** Repeat following steps for the VMs:
 
-1. In the `Qube Manager`, right-click the VM name and select `Kill`, and click `Yes` in the confirmation dialogue,
-2. Right-click the VM name and select `Settings`,
-3. In the `Settings` panel, stay on the `Basic` tab, and click the dropdown menu labeled`Net qube`,
-4. Select `(none)` in the drop-down menu, and finally,
-5. Click `OK` in the bottom right corner.
-
-> [!Caution]
-> Remember to also disable networking for `TFC-Destination` VM!
-
-
-
-### 9. Setup TFC Launchers
-
-9.1. In the `Qube Manager`, right-click each TFC VM and select `Qube Settings`
-
-9.2. In the settings panel
-
-1. go to the `Applications` tab,
-2. press the `Refresh applications` button,
-3. select the TFC application,
-4. press the `>` button to add TFC to the `Selected` applications list, and
-5. Finally, press `OK` to close the AppVM settings.
+1. In the `Qube Manager`, right-click the VM name and select `Settings`,
+2. For `TFC-Source` and `TFC-Destination` VMs, set the `Net qube` as `(none)` under the `Basic` tab.
+3. For all Qubes, under the `Applications` tab, 
+     1. Press the `Refresh applications` button, 
+     2. Select the TFC program under the `All available applications` list (on the left), and
+     3. Press the `>` button to add TFC to the `Selected` applications list (on the right).
+4. Finally, press `OK` to save changes and close the AppVM settings.
 
 
 ### 10. Launch TFC
@@ -145,7 +130,7 @@ You can also launch TFC by entering
 * `tfc-relay`       into the `TFC-Networker` VM's terminal
 
 
->[!Tip]
+>[!Warning]
 > During the use, you can save time and effort by using the Qubes' [inter-VM clipboard](https://www.qubes-os.org/doc/copy-paste/) feature to copy values -- that you'd normally need to type by hand -- across VMs in a reasonably secure way.
 >
 >To stay safe, pay attention to the message on the amount of data copied to the clipboard. It should say
