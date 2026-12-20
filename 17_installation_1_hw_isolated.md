@@ -155,4 +155,4 @@ The installer will notify you when the installation completes. You can then clos
 
 TFC is launched from the `TFC-Transmitter`, `TFC-Receiver`, or `TFC-Relay` launcher, which you can find in the OS-specific app search system or under the `Internet`, `Messaging`, or `Security` submenu of the OS's Applications menu.
 
-![4_search.png](images/17_installation/0_hw_isolated/4_search.png)
+![4_launcher.png](images/17_installation/0_hw_isolated/4_launcher.png)
