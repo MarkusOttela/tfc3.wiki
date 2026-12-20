@@ -28,6 +28,7 @@ Welcome! This wiki teaches you
 
 [FAQ](18_other_1_faq)<br>
 [Platform support](18_other_2_platform_support)<br>
+[Comparison table](18_other_3_comparison_table)<br>
 
 Threat Model<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[What TFC Protects From](0_threat_model_2_protections)<br>
