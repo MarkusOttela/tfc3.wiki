@@ -1,0 +1,31 @@
+# Traffic masking
+
+`Read time: <10 minutes`
+
+
+TFC offers two tiers of traffic masking to hide metadata about the communication between users.
+
+## TCB-to-TCB traffic masking
+
+TCB-to-TCB traffic masking is an opt-in security measure where the user locks one conversation to send messages, files, and commands at a constant rate to receiving devices. The benefit of this is that it hides when the user is using TFC, how many messages they send and on what schedule, and whether they're sending a message or a file to the contact. The downside of this is that hiding usage requires disabling all commands that would reveal when TFC is being used.
+
+![15_traffic_masking.png](images/15_security_design/15_traffic_masking.png)
+
+Under the hood, the Transmitter Program handles traffic masking with five processes: an input process, a sender process, two noise packet generator processes, and a logging process. The input process adds headers and padding to message, file, and command assembly packets and places them into either the message, file, or command queue. The noise processes fill noise queues with noise packets. Both the input process and the noise packet generator processes place identical tuples of data into the queues.
+
+The sender process runs a loop that first loads a Boolean value for the status of the message, file, and noise queues and, based on the result, picks the highest-priority queue. Each queue is either empty or has a 255-byte-long block of plaintext data waiting. Selecting the queue is done by list indexing, which has O(1) time complexity. However, this does not guarantee constant-time execution in the cryptographic sense, particularly in a high-level language such as Python. The queues are loaded under a ConstantTime context manager to reduce the attack surface further: the actual runtime of the function is much shorter on platforms that meet the minimum system requirements of Ubuntu 26.04 (dual-core 2 GHz, 6 GB RAM).
+
+Once a file or message packet is loaded from a queue, it will be encrypted and sent to the selected recipient or members of the selected group. The recipient is selected (and locked) when traffic masking mode is enabled or when the Transmitter Program is started (assuming the traffic masking setting is enabled). The delivery of the packet is again done under the ConstantTime context manager that obfuscates slight variations in timing (XChaCha20-Poly1305 is a constant-time cipher, but the Python code around it might not be). To add even more security, the constant-time context manager's delay value is altered by a random amount specified by the kernel CSPRNG. Between sent packets, the sender process checks under a separate constant-time context manager if a command is available and, based on that information, either outputs the awaiting command or a noise command. Frequent command outputs ensure the user never has to wait too long to send, e.g., a WIPE command if it comes down to it.
+
+All output packets are forwarded via a multiprocessing queue to the logging process, which will determine whether the packet will be added to the log file. Using separate processes prevents issues with I/O blocking that might affect the sender process and reveal when TFC is being used. If logging for the contact is enabled during traffic masking, only sent messages are logged. If the setting `Mask log file size` is also enabled, the user's Transmitter and Receiver Programs will log all the other sent and received packets (excluding commands) as placeholder data. This includes both whispered messages and file/noise packets. The purpose of logging whispered messages as placeholder data is to hide the fact that whispered messages have been sent: it's impossible for the physical attacker to determine from the ciphertext that the message wasn't, in fact, a noise packet.
+
+The Receiver Program handles noise packets from all contacts without any alterations to settings. To maintain per-packet forward secrecy, the Transmitter Program will have to re-derive keys between each packet, which is troublesome. If the Networked Computer or the Destination Computer of any recipient goes offline for extended periods, catching up with the hash ratchet state after coming back online might take quite some time. The only existing solution for this is to ensure client uptime. The problem can be mitigated by ensuring the Destination Computer has a fast CPU. A future consideration for better efficiency in hash ratchet performance is switching to BLAKE3, which is even faster than the BLAKE2 currently used.
+
+
+## Relay-to-Relay cover traffic
+
+TFC's Relay Programs have their own opportunistic traffic masking:
+
+**Quantity (server side):** Whenever a contact requests a message from the server, the server will use the kernel CSPRNG to choose a random number of message packets it will divulge. If the server has more datagrams waiting, it won't send more than this many packets. If it has fewer, it will generate noise data and mark the noise packets with headers. This hides the number of messages that were loaded from basic traffic analysis. Since TFC's datagrams are of constant length, TCP packet sizes that are multiples of TFC's datagram length could reveal the traffic. To mask this, the server also adds a random tail packet to the complete transmission. This ensures the packet length can be of any length between the minimum and maximum. Note that large file transmissions are not split into smaller chunks, meaning that without TCB-to-TCB traffic masking, those transmissions are not masked. Because sending an individual large file does not contribute to any program's typical traffic fingerprint, we accept this trade-off. To make the traffic look more typical, the packet size randomization follows a normal distribution. This is far from perfect, but it is much harder to identify TFC from simple I/O graphs.
+
+**Timing (client side):** To further hide the traffic pattern, after the client has fetched a set of packets from the server, it uses the kernel CSPRNG to choose a normally distributed fetch time. This is again not perfect, but as there are only so many Onion Service-based tools (Tor Browser, OnionShare, Cwtch, Ricochet, Briar, Quiet), and they all have distinct features and protocols, there is no way to unify the usage fingerprint across all of them.
