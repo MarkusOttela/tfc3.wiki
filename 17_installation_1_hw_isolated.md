@@ -76,8 +76,6 @@ For Source and Destination Computers:
 
 ## 3. Execute the installer one-liner in the OS terminal
 
-On NixOS, follow the [NixOS installation guide](17_installation_5_nixos) and select the role for each computer.
-
 * **Source/Destination Computer**<br/><br/>
 
     * Debian/Ubuntu and their derivatives

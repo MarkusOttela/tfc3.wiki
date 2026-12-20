@@ -60,7 +60,6 @@ Installation<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Hardware-isolated configuration](17_installation_1_hw_isolated)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Qubes-isolated configuration](17_installation_2_qubes_isolated)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Local Testing configuration](17_installation_3_local_testing)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[NixOS installation](17_installation_5_nixos)<br>
 
 [How to use](How-to-use)<br>
 [Update Log](18_other_4_update_log)<br>
