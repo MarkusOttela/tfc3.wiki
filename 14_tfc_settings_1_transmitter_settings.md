@@ -125,9 +125,9 @@ Disabled access controls are colored according to how vital the table above cons
 | Hash ratchet catch-up limit<br>`hash_ratchet_max_limit`                       | Maximum number of hash ratchet steps the Receiver Program performs without confirmation.                                       | `4,096`       | 0       | 100,000 | A limit of 0 requires confirmation for any nonzero catch-up.                                                               |
 | Interface warning interval (seconds)<br>`dead_interface_notification_delay_s` | Seconds between reminders for the same failed interface.                                                                       | `600`         | 1       | 604800  | Seconds; the maximum is 7 days.                                                                                            |
 | Interface failed-packet threshold<br>`dead_interface_packet_thld`             | Consecutive logical packets lost on an interface, including all automatic repeats.                                             | `10`          | 1       | 1000000 | Counts logical packets whose automatic repeats all failed.                                                                 |
-| Require resends<br>`require_resends`                                          | The Relay Program holds later packets until missing packets from the Transmitter Program are resent.                           | `False`       | N/A     | N/A     | The Receiver Program continues processing the packets it receives. [Require resends](14_tfc_settings_3_require_resends.md) |
+| Require resends<br>`require_resends`                                          | The Relay Program holds later packets until missing packets from the Transmitter Program are resent.                           | `False`       | N/A     | N/A     | The Receiver Program continues processing the packets it receives. [Require resends](14_tfc_settings_3_require_resends) |
 
-Each Gateway stores its serial settings in a local JSON file for its program. Gateway writes defaults when the file is missing, when the JSON is malformed, or when the interface list is invalid. In an otherwise usable file, Gateway restores the defaults for individual missing or invalid settings. [Data diode configuration](14_tfc_settings_2_data_diode_configuration.md#json-files)
+Each Gateway stores its serial settings in a local JSON file for its program. Gateway writes defaults when the file is missing, when the JSON is malformed, or when the interface list is invalid. In an otherwise usable file, Gateway restores the defaults for individual missing or invalid settings. [Data diode configuration](14_tfc_settings_2_data_diode_configuration#json-files)
 
 
 ### Allowed serial baud rates
@@ -140,7 +140,7 @@ To quote PySerial [documentation](https://pyserial.readthedocs.io/en/latest/pyse
 
 The [FTDI FT232RL UART converter](https://ftdichip.com/products/ft232rl/) supports up to 3,000,000 Bauds.
 
-As is discussed in [the data diode reliability article](15_security_design_14_data_diode_reliability.md), many aspects in the data diode circuit design influence which speeds work reliably.
+As is discussed in [the data diode reliability article](15_security_design_14_data_diode_reliability), many aspects in the data diode circuit design influence which speeds work reliably.
 
 
 ## Files

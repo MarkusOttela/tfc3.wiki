@@ -5,7 +5,7 @@
 This article covers TFC's configurations and explains which attacks they can automatically protect you from.
 
 >[!Note]
->Proper security also requires understanding TFC's limitations, so make sure to also read the second article on [Attacks against TFC](0_threat_model_3_attacks.md).
+>Proper security also requires understanding TFC's limitations, so make sure to also read the second article on [Attacks against TFC](0_threat_model_3_attacks).
 >
 >To ensure this article doesn't digress into the second article, caveats too long to fit in this article are marked with daggers (†). Multi-dagger items are explained briefly below the table. We will remind you about reading the second article at the end of this one.
 
@@ -243,7 +243,7 @@ TFC's hardware data diodes ensure that malware that compromises the user's endpo
   * The **Destination Computer** can get infected, but the malware cannot use the serial gateway to send keys out because the data diode blocks all outbound traffic.†
   * The **Networked Computer** can be bidirectionally accessed by the remote attacker, but it contains no secrets, and only has access to public keys and ciphertexts.
 
-As far as we know, TFC is currently the **only** messaging system that offers this type of protection. The only alternatives are QR-code-scanning-based, air-gapped messaging systems: [Hak5 (2013)](https://www.youtube.com/watch?v=D_xrlAGzQfs), [qryptr (2023)](https://github.com/gappuser/qryptr),  [Monolith (2026)](https://monolith-sec.com), and [AirGap (2026)](https://airgapmessenger.com), and as the [security design explains](15_security_design_2_the_issue_of_endpoint_security.md#tcb-on-an-air-gapped-system), there have already been attacks that cross the airgap.
+As far as we know, TFC is currently the **only** messaging system that offers this type of protection. The only alternatives are QR-code-scanning-based, air-gapped messaging systems: [Hak5 (2013)](https://www.youtube.com/watch?v=D_xrlAGzQfs), [qryptr (2023)](https://github.com/gappuser/qryptr),  [Monolith (2026)](https://monolith-sec.com), and [AirGap (2026)](https://airgapmessenger.com), and as the [security design explains](15_security_design_2_the_issue_of_endpoint_security#tcb-on-an-air-gapped-system), there have already been attacks that cross the airgap.
 
 
 
@@ -531,4 +531,4 @@ Since Mallory is assumed to have control over the Networked Computer, she knows 
 
 ## Attacks against TFC
 
-This article covered only the first part of TFC's threat model: attacks it can protect you from. Compromised Relay and Receiver Programs can still trick users into exporting secrets, and some attacks are outside TFC's threat model. Obtaining proper security requires you to understand these limitations too; thus, you need to also read the [second article](0_threat_model_3_attacks.md) on attacks against TFC.
+This article covered only the first part of TFC's threat model: attacks it can protect you from. Compromised Relay and Receiver Programs can still trick users into exporting secrets, and some attacks are outside TFC's threat model. Obtaining proper security requires you to understand these limitations too; thus, you need to also read the [second article](0_threat_model_3_attacks) on attacks against TFC.

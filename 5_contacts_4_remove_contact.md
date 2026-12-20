@@ -16,7 +16,7 @@ Next, in the `Delete contact` confirmation dialogue, she presses the <kbd>Delete
 This deletes the contact.
 
 >[!Warning]
->As was discussed in the [blocking contact article](5_contacts_3_block_contact.md), fully blocking Bob requires Alice to also take down the profile associated with Bob to prevent her online status from leaking to Bob.
+>As was discussed in the [blocking contact article](5_contacts_3_block_contact), fully blocking Bob requires Alice to also take down the profile associated with Bob to prevent her online status from leaking to Bob.
 
 >[!Important]
 >Deleting a contact also deletes their saved message history which may be problematic from the PoV of preserving evidence of abusive messages. To keep a plaintext copy of the conversation log, open the contact's **Contact Details** and click <kbd>Export Logs</kbd> under **Message Logging** before deleting the contact.

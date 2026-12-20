@@ -12,7 +12,7 @@ Sharing a contact's TFC address with your other contacts can help them connect t
 >[!Important]
 >**NEVER share TFC addresses with contacts as normal chat messages.**
 >
->**ALWAYS** use TFC's built-in contact sharing functionality as demonstrated below. To understand why, read the section on [Address-based exfiltration](0_threat_model_3_attacks.md#address-based-key-exfiltration) attacks.
+>**ALWAYS** use TFC's built-in contact sharing functionality as demonstrated below. To understand why, read the section on [Address-based exfiltration](0_threat_model_3_attacks#address-based-key-exfiltration) attacks.
 
 
 ## How to share a contact

@@ -78,7 +78,7 @@ The current suite of tests is automatically generated and, like the unit tests, 
 >[!Important]
 >This does **NOT** mean TFC has been audited.
 
-TFC's security-critical code has been reviewed once with GPT-6-Sol-high with [Daybreak Blue](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/)-level safeguards lifted. It was able to identify two relatively serious issues and closer to a hundred smaller issues related to security and stability. See [the 3.26.11 update log](18_other_4_update_log.md#changelog-32611) for the full list. The two serious ones were:
+TFC's security-critical code has been reviewed once with GPT-6-Sol-high with [Daybreak Blue](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/)-level safeguards lifted. It was able to identify two relatively serious issues and closer to a hundred smaller issues related to security and stability. See [the 3.26.11 update log](18_other_4_update_log#changelog-32611) for the full list. The two serious ones were:
 1. A physical attacker was able to bypass authentication of protected commands on an unguarded, unlocked endpoint.
 2. Malicious contacts were able to drain outgoing messages between pairs of common peers.
 

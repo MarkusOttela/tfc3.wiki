@@ -122,7 +122,7 @@ The optional per-domain peripherals are placed on separate, marked shelves. The 
 > [!Tip]
 > Note that TFC allows exporting data towards lower security domain through the application. This makes it possible to
 > use e.g. an expensive DSLR camera also for less sensitive work: You can import photos from camera to Source Computer,
-> and export them downstream to Networker through the [Declassify feature](12_data_transport_1_declassify.md).
+> and export them downstream to Networker through the [Declassify feature](12_data_transport_1_declassify).
 
 Next, we'll focus on the roles and security properties and requirements of the three computers of a TFC endpoint.
 
@@ -207,9 +207,9 @@ TFC's data diode isolation ensures malware on Destination Computer cannot direct
 
 Always assume Destination Computer and Networked Computer contain malware attempting to trick you into copying TFC's secret keys from Receiver Program into Transmitter Program or any application on Networked Computer. As these are the easiest attack vectors against TFC, it's vital to read about the relevant attacks:
 
-  * [Address-based exfiltration](0_threat_model_3_attacks.md#address-based-key-exfiltration)
-  * [Message-based exfiltration](0_threat_model_3_attacks.md#message-based-exfiltration)
-  * [Hardware-based exfiltration](0_threat_model_3_attacks.md#malicious-hardware-based-exfiltration)
+  * [Address-based exfiltration](0_threat_model_3_attacks#address-based-key-exfiltration)
+  * [Message-based exfiltration](0_threat_model_3_attacks#message-based-exfiltration)
+  * [Hardware-based exfiltration](0_threat_model_3_attacks#malicious-hardware-based-exfiltration)
 
 As the Receiver Program and Destination Computer are assumed to be compromised, but unable to defeat endpoint security on their own, TFC's help system highlights them in a milder danger color, **yellow**.
 

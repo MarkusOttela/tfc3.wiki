@@ -6,7 +6,7 @@
 
 Running TFC on [Qubes](https://www.qubes-os.org/) allows [Xen hypervisor](https://xenproject.org/) based isolation for the TCBs. In `Qubes-isolated configuration`, each TFC program runs on a dedicated Debian 10 virtual machine (VM) called a Qube. The Source and Destination VMs are isolated from the network by the hypervisor, and inter-VM data transfers are handled with [qrexec](https://www.qubes-os.org/doc/qrexec/) RPC calls.
 
-Before installing TFC on Qubes, makes sure to review the [Threat Model of the configuration](0_threat_model_2_protections.md#qubes-isolated-configuration)  to be sure it's secure enough for your needs.
+Before installing TFC on Qubes, makes sure to review the [Threat Model of the configuration](0_threat_model_2_protections#qubes-isolated-configuration)  to be sure it's secure enough for your needs.
 
 
 ## 1. Operating System Setup

@@ -147,6 +147,6 @@ In this example, the user runs
 
 The optional per-domain peripherals are placed on separate, marked shelves. The order of the shelves still follows the waterfall security order, but the user might prefer to organize them instead so that the shelves match the altitudes of each laptop on the desk. How the hardware is placed ultimately does not matter, as long as it's logical and intuitive to them and something they can be consistent about. **Remembering which is which by heart reduces the risk of connecting a peripheral to the wrong security domain.**
 
-Note that TFC allows exporting data towards a lower security domain through the application. This makes it possible to use, e.g., an expensive DSLR camera for less sensitive work as well: You can import photos from the camera to the Source Computer and export them downstream to the Networker through the [Declassify feature](12_data_transport_1_declassify.md).
+Note that TFC allows exporting data towards a lower security domain through the application. This makes it possible to use, e.g., an expensive DSLR camera for less sensitive work as well: You can import photos from the camera to the Source Computer and export them downstream to the Networker through the [Declassify feature](12_data_transport_1_declassify).
 
 In the next article, we'll focus on the roles, security properties, and requirements of the three computers of a TFC endpoint.

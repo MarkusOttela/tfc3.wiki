@@ -2,7 +2,7 @@
 
 `Read time: <10 minutes`
 
-This article continues from where [Adding a contact](5_contacts_1_add_contact.md) left off. Alice and Bob had added each other's TFC addresses as pending contacts. Next, they need to generate Pre-Shared Keys that are used to encrypt messages and files Alice and Bob send one another. Numbering will continue from the previous article.
+This article continues from where [Adding a contact](5_contacts_1_add_contact) left off. Alice and Bob had added each other's TFC addresses as pending contacts. Next, they need to generate Pre-Shared Keys that are used to encrypt messages and files Alice and Bob send one another. Numbering will continue from the previous article.
 
 ## Thumb drive roles and OPSEC
 

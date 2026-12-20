@@ -8,7 +8,7 @@ Qubes and its TFC configuration). If you are only installing TFC to study or tes
 > [!CAUTION]
 >**TFC's Local Testing configuration does NOT provide endpoint security!**
 >
->If you intend to use Local Testing version of TFC as a replacement for standard messaging apps like Signal or Cwtch, and endpoint security is not a concern for you, make sure to read the [Threat Model of the configuration](0_threat_model_2_protections.md#local-testing-configuration) first to ensure it's secure enough for your needs.
+>If you intend to use Local Testing version of TFC as a replacement for standard messaging apps like Signal or Cwtch, and endpoint security is not a concern for you, make sure to read the [Threat Model of the configuration](0_threat_model_2_protections#local-testing-configuration) first to ensure it's secure enough for your needs.
 >
 >If you intend to use the Local Testing configuration with users who use the Hardware-isolated version or the Qubes-isolated version, **your lack of endpoint security is the weakest link**. Always notify your contacts about using the Local Testing configuration, so that they know the conversation isn't endpoint secure.
 
@@ -38,7 +38,7 @@ If you intend to use the Local Testing configuration in production, to maximize 
 
 ### 2. Execute the following one-liner in the terminal:
 
-On NixOS, follow the [NixOS installation guide](17_installation_5_nixos.md) with the `local-test` role.
+On NixOS, follow the [NixOS installation guide](17_installation_5_nixos) with the `local-test` role.
 
 * Debian/Ubuntu and its derivatives
     

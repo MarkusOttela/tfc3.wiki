@@ -27,7 +27,7 @@ There are three ways to deliver the printout or thumb drive, with different leve
 ### Meeting OPSEC
 
 >[!Warning]
-> Again as was stated in [PSK overview](7_psk_1_overview.md#fetching-the-psk-can-be-dangerous), meeting the contact or visiting the dead drop can be dangerous. Never meet strangers. Read the warnings in the overview before arranging a meeting or visiting a dead drop.
+> Again as was stated in [PSK overview](7_psk_1_overview#fetching-the-psk-can-be-dangerous), meeting the contact or visiting the dead drop can be dangerous. Never meet strangers. Read the warnings in the overview before arranging a meeting or visiting a dead drop.
 
 During the face-to-face meeting, if you haven't already, you **SHOULD** 
   1. Verify public key fingerprints of a secondary end-to-end encrypted messaging app (we recommend Signal), and marking the fingerprint as verified.
@@ -50,6 +50,6 @@ Consider carefully if you should take your phone with you when you fetch contact
 
 First thing to do when you get back from the meeting, is to video call your contact over the secondary end-to-end encrypted app. Both will want to verify that neither of you had trouble during return trip from the meeting. 
 
-To ensure the E2EE video call itself is secure, we recommend you read the related OPSEC advice under [public key fingerprint verification](6_public_key_1_fingerprints.md#checking-the-off-band-channel-against-deepfakes), and that you use the code words described above to signal how the return trip went.
+To ensure the E2EE video call itself is secure, we recommend you read the related OPSEC advice under [public key fingerprint verification](6_public_key_1_fingerprints#checking-the-off-band-channel-against-deepfakes), and that you use the code words described above to signal how the return trip went.
 
 If the call is safe and contact reports that all went well, use Signal to share the macro photo of the glitter nail polish seal(s), and and compare them to the package to verify the package wasn't tampered with. After that's done, you should exchange the PSK protecting passwords in the call and make sure they're typed correctly.

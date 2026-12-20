@@ -3,7 +3,7 @@
 `Read time: <35 minutes`
 
 
-This is the continuation article for [Threat Model - What TFC Protects From](0_threat_model_2_protections.md). If you did not already read the article, we recommend reading it first, as this article also explains caveats to the security properties listed there.
+This is the continuation article for [Threat Model - What TFC Protects From](0_threat_model_2_protections). If you did not already read the article, we recommend reading it first, as this article also explains caveats to the security properties listed there.
 
 In this article, we'll go over the attacks that TFC does not protect you automatically from, as well as attacks that TFC categorically can't protect you from. 
 
@@ -306,7 +306,7 @@ File reception in TFC is disabled by default for all contacts, and it must be ma
 
 TFC compresses incoming files by default. The `Maximum decompressed file size` sets the maximum size to which a sent file can grow, and thus protects the endpoint from zip bombs.
 
-The [classify feature](12_data_transport_0_classify.md) does not allow the attacker to upload files to the Destination Computer on their own, but that does **NOT** guarantee files uploaded by the user do not carry malware with them.
+The [classify feature](12_data_transport_0_classify) does not allow the attacker to upload files to the Destination Computer on their own, but that does **NOT** guarantee files uploaded by the user do not carry malware with them.
 
 
 ## Untrustworthy contacts

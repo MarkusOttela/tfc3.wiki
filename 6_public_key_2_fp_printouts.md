@@ -4,7 +4,7 @@
 
 
 > [!NOTE]
-> This is an optional method that allows you to maximize the public key exchange verification level after [Public Key Exchange](6_public_key_0_exchange.md).
+> This is an optional method that allows you to maximize the public key exchange verification level after [Public Key Exchange](6_public_key_0_exchange).
 
 >[!Caution]
 >**NEVER** bring your Source Computer to the face-to-face meeting. Doing so exposes it to unnecessary risks, from misplacement to unauthorized access and thus infection and (possible later) key exfiltration while you're not looking. Use the printouts discussed in this article instead. Or, at the very least, write them down carefully by hand.

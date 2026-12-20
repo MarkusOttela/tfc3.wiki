@@ -24,7 +24,7 @@ The strongest assurance about which person a TFC address belongs to comes from *
 | 7                | Someone you know via E2EE video call      | You recognize their face and they say it to you                                 |
 | 8 (Best)         | Someone you know well, face-to-face       | Your contact gives you the correct address personally                           |
 
-So again, while a lot of TFC's security comes from its anonymity and lack of registration, the same anonymity makes it harder to verify to whom a TFC address belongs. **Verifying who is behind the TFC address and how much you should trust them is your responsibility.** We will return to the topic of checking value authenticity in the section on [public key verification](6_public_key_1_fingerprints.md).
+So again, while a lot of TFC's security comes from its anonymity and lack of registration, the same anonymity makes it harder to verify to whom a TFC address belongs. **Verifying who is behind the TFC address and how much you should trust them is your responsibility.** We will return to the topic of checking value authenticity in the section on [public key verification](6_public_key_1_fingerprints).
 
 In our example case below, Alice obtains Bob's TFC address over an E2EE message.
 
@@ -69,7 +69,7 @@ When Alice receives Bob's reply with his TFC address, she first selects <kbd>Add
 In the **Select Profile For New Contact** screen, the `Create New Profile` radio button is already selected. Alice enters a name for the profile (in this case `ForBob`) and presses the <kbd>OK</kbd> button. 
 
 >[!Note]
->Alice could also reuse an existing profile for Bob if she already has one. There are pros and cons for using per-contact profiles, per-social-circle profiles, and a single TFC address for everyone. Refer to the article on [TFC profiles](4_profiles_1_options.md) for more information.
+>Alice could also reuse an existing profile for Bob if she already has one. There are pros and cons for using per-contact profiles, per-social-circle profiles, and a single TFC address for everyone. Refer to the article on [TFC profiles](4_profiles_1_options) for more information.
 
 ![5_alice_enters_profile_name.png](images/5_contacts/1_add_contact/5_alice_enters_profile_name.png)
 
@@ -101,7 +101,7 @@ A correctly typed / pasted address turns into a card that shows the TFC address 
 > 
 >To block this, **ALWAYS** type TFC addresses from Relay Program.
 >
-> For an in-depth explanation, see [the section on Address Based Key Exfiltration](0_threat_model_3_attacks.md#address-based-key-exfiltration).
+> For an in-depth explanation, see [the section on Address Based Key Exfiltration](0_threat_model_3_attacks#address-based-key-exfiltration).
 
 To send a message to a contact, Transmitter Program also needs the recipient's TFC address. Since the data diode prevents Relay Program from sending it to Transmitter automatically, Alice must type the TFC address into Transmitter Program manually.
 
@@ -213,9 +213,9 @@ The rest of the experience is the same: Bob will click the received contact requ
 ## What Next?
 
 As the steps to add a contact depend entirely on the key exchange Alice and Bob selected, future steps are covered in separate articles:
-  * [Public Key Exchange](6_public_key_0_exchange.md)
-  * [PSK (printouts)](7_psk_2_create_printout.md)
-  * [PSK (thumb drives)](7_psk_3_create_thumbdrive.md)
+  * [Public Key Exchange](6_public_key_0_exchange)
+  * [PSK (printouts)](7_psk_2_create_printout)
+  * [PSK (thumb drives)](7_psk_3_create_thumbdrive)
 
 >[!Note]
 >We've organized TFC's help in such a way that the contact-related articles are next to each other, and so the next articles will be about sharing, blocking, and removing contacts. 

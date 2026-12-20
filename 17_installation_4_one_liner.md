@@ -11,7 +11,7 @@ For a complete explanation on what the one-liner does, read below.
 
 ## Breakdown of the installer one-liner
 
-The article on [installation](17_installation_1_hw_isolated.md) lists four one-liners for the different installation configurations for TFC.
+The article on [installation](17_installation_1_hw_isolated) lists four one-liners for the different installation configurations for TFC.
 
 An example of such one-liner is the local test configuration:
 

@@ -7,7 +7,7 @@
 
 
 > [!NOTE]
->You should select the `hardware-isolated configuration` when the communication must stay secure even if an organized crime group or nation state actor tried to remotely hack your devices to steal the keys and messages from the endpoints.See full threat model [here](0_threat_model_2_protections.md#hardware-isolated-configuration).
+>You should select the `hardware-isolated configuration` when the communication must stay secure even if an organized crime group or nation state actor tried to remotely hack your devices to steal the keys and messages from the endpoints.See full threat model [here](0_threat_model_2_protections#hardware-isolated-configuration).
 
 
 ## 1. Preparation of hardware
@@ -77,7 +77,7 @@ For Source and Destination computers
 
 ## 3. Execute the installer one-liner in the OS terminal:
 
-On NixOS, follow the [NixOS installation guide](17_installation_5_nixos.md) and select the role for each computer.
+On NixOS, follow the [NixOS installation guide](17_installation_5_nixos) and select the role for each computer.
 
 * Source/Destination Computer
 

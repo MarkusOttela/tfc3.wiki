@@ -152,7 +152,7 @@ As the user's Relay and Receiver Programs use their own packet numbering system,
 
 One tempting way to solve the problem would be to bundle internal message numbers issued by the sender. Then, if message #1234 arrives at the user and, next, message #1236 arrives, the Receiver Program could give the user a notification that says "Please ask the contact to resend their message #1235".
 
-While this could, in principle, work, it would also mean the Receiver Program (that's assumed to be compromised) is now telling the user to type arbitrary values into their Transmitter Program. The design necessitates that the user sends these values to a potentially malicious contact, and it thus opens the Message Based Exfiltration attack vector described in the [threat model](0_threat_model_3_attacks.md#message-based-exfiltration).
+While this could, in principle, work, it would also mean the Receiver Program (that's assumed to be compromised) is now telling the user to type arbitrary values into their Transmitter Program. The design necessitates that the user sends these values to a potentially malicious contact, and it thus opens the Message Based Exfiltration attack vector described in the [threat model](0_threat_model_3_attacks#message-based-exfiltration).
 
 While nothing blocks the **Slow, Indirect Message Based Exfiltration**, there is no reason to make the attacker's job easier. Thus, the user describing to the contact that they missed messages after the message that began with "This has been..." is less reliable but, at the same time, safer.
 

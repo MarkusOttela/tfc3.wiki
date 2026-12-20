@@ -38,7 +38,7 @@ There can be no admin to kick members from groups because no TFC user can send a
 
 ### There is no message moderation
 
-While it could be possible to make, e.g., the group creator able to send message deletion commands that delete messages sent by other users, those messages should be identified by some value that gets sent to contacts. This unfortunately opens up an attack vector for [message-based exfiltration](0_threat_model_3_attacks.md#message-based-exfiltration).
+While it could be possible to make, e.g., the group creator able to send message deletion commands that delete messages sent by other users, those messages should be identified by some value that gets sent to contacts. This unfortunately opens up an attack vector for [message-based exfiltration](0_threat_model_3_attacks#message-based-exfiltration).
 
 ### Moderation is personal
 

@@ -4,7 +4,7 @@
 
 Every time Transmitter Program is launched, it exports your TFC profile(s) and contact information to Relay Program. This ensures Relay Program is able to communicate with your contacts by setting up Onion Services for each profile.
 
-For TFC to work, the **Relay Setup Data** needs to be available for Relay Program. Since the **data diode** is not reliable data transfer mechanism, and since it prevents Relay Program from telling Transmitter it successfully received the data, you will have to confirm this by typing the  [confirmation code](15_security_design_14_data_diode_reliability.md#confirmation-codes) from the Relay Program into the Transmitter Program:
+For TFC to work, the **Relay Setup Data** needs to be available for Relay Program. Since the **data diode** is not reliable data transfer mechanism, and since it prevents Relay Program from telling Transmitter it successfully received the data, you will have to confirm this by typing the  [confirmation code](15_security_design_14_data_diode_reliability#confirmation-codes) from the Relay Program into the Transmitter Program:
 
 ![0_startup_relay_setup.png](images/3_relay_setup/0_startup_relay_setup.png)
 

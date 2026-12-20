@@ -1,6 +1,6 @@
 # Test a NixOS build from the Dulwich LAN repository
 
-For regular installation, see [Install TFC on NixOS](17_installation_5_nixos.md).
+For regular installation, see [Install TFC on NixOS](17_installation_5_nixos).
 
 ## TL;DR
 

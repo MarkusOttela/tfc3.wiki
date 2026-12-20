@@ -9,7 +9,7 @@ of free RAM. Pre-shared keys, if you decide to use those, have a minimum require
 
 A non-metered internet connection is almost mandatory due to constant cover traffic between the Relay Programs of users.
 
-For data diode-isolated systems, please refer to the Wiki's [preparation of hardware](17_installation_1_hw_isolated.md#1-preparation-of-hardware) to check that the necessary modifications can be performed on the hardware before purchasing it.
+For data diode-isolated systems, please refer to the Wiki's [preparation of hardware](17_installation_1_hw_isolated#1-preparation-of-hardware) to check that the necessary modifications can be performed on the hardware before purchasing it.
 
 
 ### Why Python?
@@ -28,7 +28,7 @@ End-to-end encryption on a networked system might be more usable, and it does in
 
 TFC is, yes, a step back in usability and not a guaranteed solution, but its security architecture provides a level of security no conventional software-only messenger can ever provide. The closest attempts have been QR code scanning-based, air-gapped messaging systems: [Hak5 (2013)](https://www.youtube.com/watch?v=D_xrlAGzQfs), [qryptr (2023)](https://github.com/gappuser/qryptr), [Monolith (2026)](https://monolith-sec.com), and [AirGap (2026)](https://airgapmessenger.com).
 
-The unfortunate truth is that an air gap [does not prevent key exfiltration over the ciphertext exchange channel](15_security_design_2_the_issue_of_endpoint_security.md#tcb-on-an-air-gapped-system) like TFC's [split TCB over data diodes does](15_security_design_2_the_issue_of_endpoint_security.md#split-tcb-architecture).
+The unfortunate truth is that an air gap [does not prevent key exfiltration over the ciphertext exchange channel](15_security_design_2_the_issue_of_endpoint_security#tcb-on-an-air-gapped-system) like TFC's [split TCB over data diodes does](15_security_design_2_the_issue_of_endpoint_security#split-tcb-architecture).
 
 TFC's usage comes with the overhead of typing long keys. But after the contact has been added, it becomes near-frictionless, as it requires no per-message QR code scanning. This makes TFC by far the most convenient messaging tool under the threat model of attacks against the endpoint.
 
@@ -77,4 +77,4 @@ See [this](https://github.com/maqp/tfc/issues/12) issue for a detailed dissectio
 
 ### Which serial settings should I use?
 
-See the security design's section on the data diode's [baud rate](15_security_design_14_data_diode_reliability.md#baud-rate) and [error correction](15_security_design_14_data_diode_reliability.md#reed-solomon-error-correction).
+See the security design's section on the data diode's [baud rate](15_security_design_14_data_diode_reliability#baud-rate) and [error correction](15_security_design_14_data_diode_reliability#reed-solomon-error-correction).

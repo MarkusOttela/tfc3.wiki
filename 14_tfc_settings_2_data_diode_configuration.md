@@ -34,7 +34,7 @@ Once you've specified the data diodes, press the <kbd>Save</kbd> button.
 
 ## Global serial interface settings
 
-As all three computers must use the same serial baud rate and error correction value, these settings are adjusted from [Transmitter Settings](14_tfc_settings_1_transmitter_settings.md).
+As all three computers must use the same serial baud rate and error correction value, these settings are adjusted from [Transmitter Settings](14_tfc_settings_1_transmitter_settings).
 
 
 ## JSON files
@@ -51,4 +51,4 @@ The contents of the files look like this:
 
 ![5_json_file.png](images/14_tfc_settings/data_diode_configuration/5_json_file.png)
 
-If you can't seem to send data between the computers, you can try to reset the serial baud rate and error correction values to their defaults or use an even lower [supported baud rate](15_security_design_14_data_diode_reliability.md#baud-rate).
+If you can't seem to send data between the computers, you can try to reset the serial baud rate and error correction values to their defaults or use an even lower [supported baud rate](15_security_design_14_data_diode_reliability#baud-rate).

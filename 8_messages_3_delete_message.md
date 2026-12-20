@@ -23,6 +23,6 @@ This sends the contact another message that requests the deletion of the origina
 >[!Warning]
 >This feature is best-effort and offered as is. There is no guarantee that the packet that requests deletion will not be dropped between the recipient's Networked Computer and Destination Computer, resulting in the message never being deleted. As the Transmitter Program will also need to delete the message, no button that re-requests the deletion can be retained.
 >
->The only way to make packet drops unlikely is to [improve the data diode reliability](15_security_design_14_data_diode_reliability.md).
+>The only way to make packet drops unlikely is to [improve the data diode reliability](15_security_design_14_data_diode_reliability).
 >
 >If your data diode has poor reliability, strongly consider not enabling message logging until the hardware issue is mitigated.

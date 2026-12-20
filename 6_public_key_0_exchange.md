@@ -2,7 +2,7 @@
 
 `Read time: <10 minutes`
 
-This article continues from where [Adding a contact](5_contacts_1_add_contact.md) left off. Alice and Bob had added each other's TFC addresses as pending contacts. Next, they need to exchange the public keys that are used to encrypt messages and files Alice and Bob send one another. Numbering will continue from the previous article.
+This article continues from where [Adding a contact](5_contacts_1_add_contact) left off. Alice and Bob had added each other's TFC addresses as pending contacts. Next, they need to exchange the public keys that are used to encrypt messages and files Alice and Bob send one another. Numbering will continue from the previous article.
 
 ## 11. Bob types the public key over time
 
@@ -77,4 +77,4 @@ While Bob works on the public key, Alice's Transmitter Program will tell her tha
 Once Bob is done, Alice will receive the public key, and she will repeat the steps above to input the public key from the Relay Program into the Transmitter Program. After the keys have been delivered to her Receiver Program and Alice has typed the confirmation code, the key exchange is technically complete. **However**:
 
 > [!Caution]
-> While Alice and Bob can now send each other messages, the communications channel is not safe to use until Alice and Bob have verified the public key fingerprints. These will be discussed in [the next article](6_public_key_1_fingerprints.md).
+> While Alice and Bob can now send each other messages, the communications channel is not safe to use until Alice and Bob have verified the public key fingerprints. These will be discussed in [the next article](6_public_key_1_fingerprints).

@@ -12,7 +12,7 @@ TFC is the first messaging tool designed to be run in a hardware configuration t
 
 1. It uses a distributed software architecture over three data-diode-connected computers. This design prevents the majority of exfiltration attacks in an automated way. The time and effort spent on building the data diode and typing keys pay off as superior endpoint security. It beats even airgapped PGP, not just in terms of security but also in usability, as it removes the need to constantly import/export ciphertexts with [thumb drives](https://www.theguardian.com/world/2013/sep/05/nsa-how-to-remain-secure-surveillance) or [QR codes](https://www.youtube.com/watch?v=D_xrlAGzQfs).<br/><br/>
 
-2. It exploits the modular nature of computers, which allows airgapping the hardware. This also takes some effort, but in return, the majority of covert exfiltration channels the data diode did not address are removed. Doing so is also cheaper than purchasing a laptop with hardware kill switches. The necessary modifications are listed in the [pre-installation steps](17_installation_1_hw_isolated.md#1-preparation-of-hardware).<br/><br/>
+2. It exploits the modular nature of computers, which allows airgapping the hardware. This also takes some effort, but in return, the majority of covert exfiltration channels the data diode did not address are removed. Doing so is also cheaper than purchasing a laptop with hardware kill switches. The necessary modifications are listed in the [pre-installation steps](17_installation_1_hw_isolated#1-preparation-of-hardware).<br/><br/>
 
 3. It provides a how-to-use guide that doubles as an **OPSEC manual** that covers:
     * **Operational security:** Incorrect use can break TFC's security.
@@ -30,7 +30,7 @@ TFC's entire selling point is its security, and a large part of that comes from 
 
 The threat model is split into two articles that explain the full threat model TFC is designed against, so that you can make an informed decision on whether a configuration and the processes surrounding it are secure enough for your needs:
 
-1. **[What TFC Protects From](0_threat_model_2_protections.md)** covers what TFC can protect you from automatically as part of its normal workflow, provided you use it correctly.
-2. **[Attacks Against TFC](0_threat_model_3_attacks.md)** covers attacks that can exfiltrate keys either because
+1. **[What TFC Protects From](0_threat_model_2_protections)** covers what TFC can protect you from automatically as part of its normal workflow, provided you use it correctly.
+2. **[Attacks Against TFC](0_threat_model_3_attacks)** covers attacks that can exfiltrate keys either because
    1. The user inadvertently helps the attacker, or because
    2. The attacker uses an attack so sophisticated it's outside TFC's threat model.

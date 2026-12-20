@@ -4,7 +4,7 @@
 
 1. Use a NixOS 26.11 desktop with a Wayland session and an account with `sudo` access. Open a terminal and run `echo "$XDG_SESSION_TYPE"` to check that it prints `wayland`. [NixOS installation guide](https://nixos.org/manual/nixos/stable/#sec-installation)
 2. Choose a commit on the `master` branch that contains `install/os_specific/nix_os/tfc.nix`. Copy its full commit ID from the commit page. [TFC repository](https://github.com/maqp/tfc)
-3. Pick one role per computer. For dedicated computers, follow the [hardware-isolated setup](17_installation_1_hw_isolated.md) for hardware preparation and network isolation. The examples below fetch TFC directly from GitHub.
+3. Pick one role per computer. For dedicated computers, follow the [hardware-isolated setup](17_installation_1_hw_isolated) for hardware preparation and network isolation. The examples below fetch TFC directly from GitHub.
 
 | Setup | `programs.tfc.role` | Desktop launcher |
 |---|---|---|
@@ -75,4 +75,4 @@
 - **Offline Help**. For the Transmitter or Local Testing role, clone the wiki with `git clone https://github.com/maqp/tfc.wiki.git`. Copy the Markdown files, `images/`, and `files/` into a `tfc-wiki` directory beside your configuration file. Add `programs.tfc.wikiSource = ./tfc-wiki;`, add the copied files to Git if using a Git-backed flake, and rebuild. The default installation includes the Legal pages.
 - **Built-in UART scan**. Set `security.polkit.enable = true;` and `security.polkit.enablePkexecWrapper = true;`, use a desktop session with a polkit authentication agent, and rebuild.
 
-For development builds from a LAN server, see [Test a NixOS build from the LAN repository](17_installation_6_nix_lan_install.md).
+For development builds from a LAN server, see [Test a NixOS build from the LAN repository](17_installation_6_nix_lan_install).

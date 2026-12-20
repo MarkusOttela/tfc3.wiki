@@ -65,7 +65,7 @@ In this case, Bob wants to keep Alice in a separate profile. Bob creates a new p
 
 ![4_bob_types_new_profile_name.png](images/11_profile_migration/migration/4_bob_types_new_profile_name.png)
 
-Alice then receives Bob's migration request and [updates Bob's TFC address](11_profile_migration_2_change_address.md).
+Alice then receives Bob's migration request and [updates Bob's TFC address](11_profile_migration_2_change_address).
 
 ## 5. Bob completes the migration
 
@@ -92,7 +92,7 @@ Next, Bob's Transmitter Program will update the TFC profile associated with Alic
 
 ## 8. Bob deletes the old profile
 
-Once Alice has been migrated, Bob completes the migration for the rest of the contacts to different profiles or [deletes them](5_contacts_4_remove_contact.md). Once the profile is empty, Bob right-clicks the profile, clicks the <kbd>Delete&nbsp;Profile</kbd> button, and authenticates if necessary.
+Once Alice has been migrated, Bob completes the migration for the rest of the contacts to different profiles or [deletes them](5_contacts_4_remove_contact). Once the profile is empty, Bob right-clicks the profile, clicks the <kbd>Delete&nbsp;Profile</kbd> button, and authenticates if necessary.
 
 ![8_bob_deletes_the_old_profile.png](images/11_profile_migration/migration/8_bob_deletes_the_old_profile.png)
 
