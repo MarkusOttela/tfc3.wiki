@@ -43,3 +43,12 @@
 | [NixOS 26.11.2936](https://nixos.org/)                       | [Depends on desktop](https://nixos.org/download/#nixos-iso)                                                                                                                                                                                  | TODO                  | TODO          | TODO          | TODO                  |
 | [Qubes OS](https://www.qubes-os.org/)                        | ✅ [Separate X11 per qube](https://www.qubes-os.org/doc/GUIdocs/)                                                                                                                                                                            | TODO                  | TODO          | TODO          | -                     |
 | [Tails 7.19.1](https://tails.net/)                           | ✅ [Wayland](https://blog.torproject.org/new-release-tails-58/)                                                                                                                                                                              | -                     | TODO          | -             | -                     |
+
+
+### Which OS should I install on the Source/Destination Computer? 
+
+Our first recommendation is to use [Debian Live KDE or Live GNOME](https://www.debian.org/CD/live/#choose_live). Which one you choose depends entirely on your preference. For a comparison, see e.g. [this video](https://www.youtube.com/watch?v=rwOsJa8BCcA). Debian provides excellent stability and [extensive support for reproducible builds](https://reproduce.debian.net/).
+
+Our second recommendation is Fedora, either [KDE Plasma Desktop](https://fedoraproject.org/kde/) or the [Workstation (GNOME)](https://fedoraproject.org/workstation/) version. Fedora releases new versions more frequently, providing earlier access to new cryptographic algorithms, security mechanisms and other software features.
+
+All four options use Wayland by default and offer user-friendly graphical installers and full-disk encryption support.
