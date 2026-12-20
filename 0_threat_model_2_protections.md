@@ -16,7 +16,7 @@ TFC runs in three distinct configurations that offer varying levels of endpoint 
 * Qubes-isolated configuration (high security)
 * Local Testing configuration and its data diode simulator variant (security matches metadata-private apps)
 
-![](images/0_threat_model/tfc_configurations.png)
+![](images/0_threat_model/tfc_configurations.jpg)
 
 >[!Important]
 >The majority of the screenshots of TFC on this wiki are taken from the `Local Testing configuration`, as it's the easiest way to take screenshots that capture the state of all three programs of one endpoint at the same time. This does **not** mean you should run TFC in the `Local Testing configuration`!

@@ -14,11 +14,11 @@ TFC allows you to remotely delete sent messages from your own and your contacts'
 
 You can delete a message in TFC by right-clicking it in the Transmitter Program's list of sent messages and clicking the <kbd>Delete&nbsp;Message</kbd> button.
 
-![0_context_menu.png](images/8_messages/3_delete_message/0_context_menu.png)
+![0_context_menu.jpg](images/8_messages/3_delete_message/0_context_menu.jpg)
 
 This sends the contact another message that requests the deletion of the original message.
 
-![1_deletion.png](images/8_messages/3_delete_message/1_deletion.png)
+![1_deletion.jpg](images/8_messages/3_delete_message/1_deletion.jpg)
 
 >[!Warning]
 >This feature is best-effort and offered as is. There is no guarantee that the packet that requests deletion will not be dropped between the recipient's Networked Computer and Destination Computer, resulting in the message never being deleted. As the Transmitter Program will also need to delete the message, no button that re-requests the deletion can be retained.

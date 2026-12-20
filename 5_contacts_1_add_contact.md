@@ -41,11 +41,11 @@ Since Bob does not yet have Alice's TFC address, he won't start adding Alice rig
 
 First, Bob presses the <kbd>Create Profile</kbd> button in the <kbd>+</kbd>-menu (aka Add-menu) and authenticates if necessary.
 
-![1_bob_selects_create_profile.png](images/5_contacts/1_add_contact/1_bob_selects_create_profile.png)
+![1_bob_selects_create_profile.jpg](images/5_contacts/1_add_contact/1_bob_selects_create_profile.jpg)
 
 Bob then enters the profile name for Alice. The profile name can be anything, but it should indicate the context of the profile. In this case, he calls it `ForAlice` to indicate to himself he's only using it to talk to Alice. He then presses the <kbd>OK</kbd> button.
 
-![2_bob_gives_the_profile_a_name.png](images/5_contacts/1_add_contact/2_bob_gives_the_profile_a_name.png)
+![2_bob_gives_the_profile_a_name.jpg](images/5_contacts/1_add_contact/2_bob_gives_the_profile_a_name.jpg)
 
 This creates a new profile (`U:kk3lw` in this case) that appears on all three programs. The `U:` indicates it's a `User address`, i.e., the truncated TFC address belongs to one of Bob's profiles instead of a contact.
 
@@ -57,21 +57,21 @@ Next, in Bob's Relay Program, he
   2. Presses the <kbd>Copy</kbd> button on the right side of the **Profile TFC address**; and
   3. Pastes the TFC address (in this case `kk3lwhkgyb372aljqazdy4ljorxrazg5n6gvsfxapt4y4rxnmlbq6xyd`) into Signal. 
 
-![3_bob_sends_profile_address_to_alice.png](images/5_contacts/1_add_contact/3_bob_sends_profile_address_to_alice.png)
+![3_bob_sends_profile_address_to_alice.jpg](images/5_contacts/1_add_contact/3_bob_sends_profile_address_to_alice.jpg)
 
 
 ## 4. Alice creates a profile for Bob
 
 When Alice receives Bob's reply with his TFC address, she first selects <kbd>Add New Contact</kbd> from the <kbd>+</kbd>-menu and authenticates if necessary.
 
-![4_alice_selects_add_new_contact.png](images/5_contacts/1_add_contact/4_alice_selects_add_new_contact.png)
+![4_alice_selects_add_new_contact.jpg](images/5_contacts/1_add_contact/4_alice_selects_add_new_contact.jpg)
 
 In the **Select Profile For New Contact** screen, the `Create New Profile` radio button is already selected. Alice enters a name for the profile (in this case `ForBob`) and presses the <kbd>OK</kbd> button. 
 
 >[!Note]
 >Alice could also reuse an existing profile for Bob if she already has one. There are pros and cons for using per-contact profiles, per-social-circle profiles, and a single TFC address for everyone. Refer to the article on [TFC profiles](4_profiles_1_options) for more information.
 
-![5_alice_enters_profile_name.png](images/5_contacts/1_add_contact/5_alice_enters_profile_name.png)
+![5_alice_enters_profile_name.jpg](images/5_contacts/1_add_contact/5_alice_enters_profile_name.jpg)
 
 
 ## 5. Alice copies Bob's address to Relay Program
@@ -81,13 +81,13 @@ To add Bob's TFC address, Alice
   2. Ensures that the `Contact Requests` tab is selected.
   3. Presses the <kbd>+</kbd> button.
 
-![6_alice_opens_manual_address_add_card.png](images/5_contacts/1_add_contact/6_alice_opens_manual_address_add_card.png)
+![6_alice_opens_manual_address_add_card.jpg](images/5_contacts/1_add_contact/6_alice_opens_manual_address_add_card.jpg)
 
 This opens an **Add Address Manually** card into which Alice copy-pastes the TFC address she received from Bob over Signal.
 
 A correctly typed / pasted address turns into a card that shows the TFC address as eight chunks of seven characters each.
 
-![7_alice_pastes_bobs_address.png](images/5_contacts/1_add_contact/7_alice_pastes_bobs_address.png)
+![7_alice_pastes_bobs_address.jpg](images/5_contacts/1_add_contact/7_alice_pastes_bobs_address.jpg)
 
 
 >[!Note]
@@ -105,7 +105,7 @@ A correctly typed / pasted address turns into a card that shows the TFC address 
 
 To send a message to a contact, Transmitter Program also needs the recipient's TFC address. Since the data diode prevents Relay Program from sending it to Transmitter automatically, Alice must type the TFC address into Transmitter Program manually.
 
-![8_alice_types_the_address.png](images/5_contacts/1_add_contact/8_alice_types_the_address.png)
+![8_alice_types_the_address.jpg](images/5_contacts/1_add_contact/8_alice_types_the_address.jpg)
 
 To make this easy, Transmitter Program sends every letter typed into the Transmitter Program back to Relay Program in real time. 
 
@@ -115,7 +115,7 @@ Since Relay Program can display multiple contact requests for a single profile a
 
 In the example below, when the card is selected, Relay Program can show Alice she has made a typo in the last character of `box A`.
 
-![9_alice_selects_card.png](images/5_contacts/1_add_contact/9_alice_selects_card.png)
+![9_alice_selects_card.jpg](images/5_contacts/1_add_contact/9_alice_selects_card.jpg)
 
 >[!Tip]
 >**Type effortlessly**<br/>
@@ -140,14 +140,14 @@ In the example below, when the card is selected, Relay Program can show Alice sh
 
 The Transmitter Program also checks that the TFC address's checksum is correct. It's thus difficult to install a TFC address that contains typos. If the checksum is invalid, you need to observe the real-time feedback on Relay Program to locate the typo(s). In this case, the last character was typed in as `f` when it should have been `d`.
 
-![10_transmitter_detects_typo.png](images/5_contacts/1_add_contact/10_transmitter_detects_typo.png)
+![10_transmitter_detects_typo.jpg](images/5_contacts/1_add_contact/10_transmitter_detects_typo.jpg)
 
 
 ## 7. Alice types the nickname into Transmitter Program
 
 Next, Alice sets the nickname `Bob` for Bob.
 
-![11_alice_enters_nick.png](images/5_contacts/1_add_contact/11_alice_enters_nick.png)
+![11_alice_enters_nick.jpg](images/5_contacts/1_add_contact/11_alice_enters_nick.jpg)
 
 >[!Note]
 >The nickname is the local display name for the contact. It is only visible in Alice's Transmitter and Receiver Programs. Even her Relay Program does not see the nickname, let alone Bob. 
@@ -193,7 +193,7 @@ Finally, Alice and Bob must choose the key exchange method. TFC offers two key e
 
 Once the key exchange is selected, Transmitter Program will send a pending contact for Bob to her Receiver Program. Since the data diode is not a reliable data transmission path, Alice must confirm data was successfully received by typing the **confirmation code** from her Receiver Program into her Transmitter Program.
 
-![13_alice_types_confirmation_code.png](images/5_contacts/1_add_contact/13_alice_types_confirmation_code.png)
+![13_alice_types_confirmation_code.jpg](images/5_contacts/1_add_contact/13_alice_types_confirmation_code.jpg)
 
 >[!Tip]
 >If the pending contact data isn't received by the Receiver Program due to a packet drop, wait until the auto-resend timer reaches 00:00. The packet is then automatically resent to Receiver Program.
@@ -204,7 +204,7 @@ Once Alice has accepted the key exchange and pressed the <kbd>OK</kbd> button, h
 
 Bob will then add Alice as a contact. Since Bob already created the profile for Alice in step 2, Bob **MUST** select the **Use Existing Profile** radio button, choose the profile `ForAlice` from the drop-menu, and then press the <kbd>OK</kbd> button.
 
-![14_bob_adds_existing_profile.png](images/5_contacts/1_add_contact/14_bob_adds_existing_profile.png)
+![14_bob_adds_existing_profile.jpg](images/5_contacts/1_add_contact/14_bob_adds_existing_profile.jpg)
 
 The rest of the experience is the same: Bob will click the received contact request card, type the TFC address and nick, leave the key exchange at the default value, and press the <kbd>OK</kbd> button. When the Receiver Program gives Bob the confirmation code, he will type it into his Transmitter.
 

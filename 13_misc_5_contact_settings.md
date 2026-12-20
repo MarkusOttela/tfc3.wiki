@@ -2,7 +2,7 @@
 
 Contact Settings allow you to control per-contact settings. You can open the settings panel by clicking the contact's name in the conversation.
 
-![0_contact_settings.png](images/13_misc/5_contact_settings/0_contact_settings.png)
+![0_contact_settings.jpg](images/13_misc/5_contact_settings/0_contact_settings.jpg)
 
 The options are self-explanatory, but we'll make some notes below.
 

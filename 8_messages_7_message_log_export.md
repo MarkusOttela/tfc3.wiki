@@ -19,12 +19,12 @@ Exporting logs means writing them to the Source and Destination Computers' disks
 
 To export message logs for a conversation, you can either type the command `/export` into the message input window or click the <kbd>Export&nbsp;Logs</kbd> button in the Contact Settings.
 
-![0_export_button_location.png](images/8_messages/7_message_log_export/0_export_button_location.png)
+![0_export_button_location.jpg](images/8_messages/7_message_log_export/0_export_button_location.jpg)
 
 The Transmitter Program will ask you to either authenticate or, if authentication is disabled, to confirm the action.
 
-![1_export_confirmation_prompt.png](images/8_messages/7_message_log_export/1_export_confirmation_prompt.png)
+![1_export_confirmation_prompt.jpg](images/8_messages/7_message_log_export/1_export_confirmation_prompt.jpg)
 
 The Transmitter Program will then send an `export log file` command to the Receiver Program, and both programs will export the log file and open the export directory in the OS's file manager.
 
-![2_exported_logs.png](images/8_messages/7_message_log_export/2_exported_logs.png)
+![2_exported_logs.jpg](images/8_messages/7_message_log_export/2_exported_logs.jpg)

@@ -6,7 +6,7 @@
 >[!Note]
 >This section continues from `step 11` of the **Contact Discovery** section, where the Receiver Program has added the addresses as pending contacts. The URL token derivation and usage to obtain **TFC DATA** happen in the background and are ignored here.
 
-![12_pubkey.png](images/15_security_design/12_pubkey.png)
+![12_pubkey.jpg](images/15_security_design/12_pubkey.jpg)
 
 >[!Note]
 >In the explanation below, values from the contact are marked with a single quote `'` in the text, and with lavender-colored values in the illustration.

@@ -29,11 +29,11 @@ A public key fingerprints are human-readable **checksums** you can read and **co
 
 The public key fingerprints can be viewed by clicking the colored number button <kbd>#</kbd> opposite the contact nick in the conversation. By default the value is 0.
 
-![0_fingerprint_location.png](images/6_public_key/1_fingerprints/0_fingerprint_location.png)
+![0_fingerprint_location.jpg](images/6_public_key/1_fingerprints/0_fingerprint_location.jpg)
 
 This opens the public key fingerprint modal that shows two 75-digit decimal fingerprints. The popover also shows the trust slider that is discussed further below.
 
-![1_fingerprint_modal.png](images/6_public_key/1_fingerprints/1_fingerprint_modal.png)
+![1_fingerprint_modal.jpg](images/6_public_key/1_fingerprints/1_fingerprint_modal.jpg)
 
 >[!Note]
 > **Are you fingerprinting users?**<br/>
@@ -98,7 +98,7 @@ You should use the strongest authentication method that works for you and your c
 
 E.g., suppose Alice and Bob, who completed the key exchange in the previous articles, have advanced to this position. They have a pre-existing Signal E2EE conversation they've verified face-to-face earlier. Alice initiates a video call, and after utilizing the methods above to establish they're not under an impersonation attack, they read the fingerprint assigned to them to read. Once the fingerprints match, Alice and Bob move the slider to level `9` for an E2EE video call, press Save, and, if enabled, authenticate to save the verification level.
 
-![2_storing_fingerprint.png](images/6_public_key/1_fingerprints/2_storing_fingerprint.png)
+![2_storing_fingerprint.jpg](images/6_public_key/1_fingerprints/2_storing_fingerprint.jpg)
 
 ## The trust slider level should advance as the trust relationship grows
 

@@ -175,21 +175,21 @@ Cut three 6-pin connectors from the strip using wire cutters and install them in
 >
 >If you accidentally solder it the wrong way around, the pins will be too high for the case, and you'll have to file the hole in the case to make it taller.
 
-![4_assembly_step_1.png](images/16_data_diode_building/3_pcb/4_assembly_step_1.png)
+![4_assembly_step_1.jpg](images/16_data_diode_building/3_pcb/4_assembly_step_1.jpg)
 
 
 ### Step 2 - DIP-8 sockets
 
 The next components are the DIP-8 sockets. Pay attention to the sockets' notches. They should point outwards, i.e., match the notches on the PCB silkscreen.
 
-![4_assembly_step_2.png](images/16_data_diode_building/3_pcb/4_assembly_step_2.png)
+![4_assembly_step_2.jpg](images/16_data_diode_building/3_pcb/4_assembly_step_2.jpg)
 
 
 ### Step 3 - capacitors
 
 Next, solder the capacitors to positions C1..C4 on the board. You can use either through-hole capacitors or the SMT ones, **not both**. The through-hole capacitors are much easier to install, but SMT capacitors perform slightly better, so use those if you have the necessary tools and experience to install them.
 
-![4_assembly_step_3.png](images/16_data_diode_building/3_pcb/4_assembly_step_3.png)
+![4_assembly_step_3.jpg](images/16_data_diode_building/3_pcb/4_assembly_step_3.jpg)
 
 >[!Important]
 >At this point, it's a very good idea to use a [multimeter's continuity test functionality](https://www.youtube.com/watch?v=7UktyEIc-n8) to check for (unintended) solder bridges and verify that all connections work.
@@ -200,7 +200,7 @@ Use a soldering iron to install the thread inserts in the PCB standoffs and the 
 
 Next, use a 3 mm hex key or a small flat-head screwdriver to push out the breakaway plugs.
 
-![4_assembly_step_4.png](images/16_data_diode_building/3_pcb/4_assembly_step_4.png)
+![4_assembly_step_4.jpg](images/16_data_diode_building/3_pcb/4_assembly_step_4.jpg)
 
 
 ### Step 5 - finishing touches
@@ -215,14 +215,14 @@ Screw the PCB into the case and attach the serial adapter cables' connectors to 
 
 Finally, close the lid with the four screws.
 
-![4_assembly_step_5.png](images/16_data_diode_building/3_pcb/4_assembly_step_5.png)
+![4_assembly_step_5.jpg](images/16_data_diode_building/3_pcb/4_assembly_step_5.jpg)
 
 
 ### Step 6 - connect the data diode to the computers
 
 The data diode is now complete. Connect the data diode between the Source, Destination, and Networked Computers.
 
-![5_pcb_dd_layout.png](images/16_data_diode_building/3_pcb/5_pcb_dd_layout.png)
+![5_pcb_dd_layout.jpg](images/16_data_diode_building/3_pcb/5_pcb_dd_layout.jpg)
 
 >[!Tip]
 >**Strain relief**<br/>

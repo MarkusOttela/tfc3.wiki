@@ -19,11 +19,11 @@ Alice and Bob agree to meet over a coffee and decide it to be a good opportunity
 
 Bob, who has used TFC for a longer time, has already made an investment and bought a USB printer that's dedicated to the Source Computer. Bob only has to open the fingerprints popover and press the <kbd>Print</kbd> button.
 
-![0_bob_presses_print_fp.png](images/6_public_key/2_fingerprints_f2f/0_bob_presses_print_fp.png)
+![0_bob_presses_print_fp.jpg](images/6_public_key/2_fingerprints_f2f/0_bob_presses_print_fp.jpg)
 
 This opens the fingerprints as a PDF using the default PDF reader of Bob's Source Computer. Bob can then print it directly on paper and trust it as such.
 
-![1_bobs_fingerprint_pdf.png](images/6_public_key/2_fingerprints_f2f/1_bobs_fingerprint_pdf.png)
+![1_bobs_fingerprint_pdf.jpg](images/6_public_key/2_fingerprints_f2f/1_bobs_fingerprint_pdf.jpg)
 
 ## Using the Networked Computer's printer
 
@@ -46,13 +46,13 @@ Alice also opens the fingerprint popover by pressing the green <kbd>9</kbd> butt
 >
 >Naturally, since Alice only has one contact (Bob) at this point, it's trivial for an attacker to determine with whom she's checking the fingerprints at this point.
 
-![3_alices_fingerprint_pdf.png](images/6_public_key/2_fingerprints_f2f/3_alices_fingerprint_pdf.png)
+![3_alices_fingerprint_pdf.jpg](images/6_public_key/2_fingerprints_f2f/3_alices_fingerprint_pdf.jpg)
 
 ## Verifying exported fingerprint printout
 
 Once Alice has printed the fingerprints, she tries to close the **Public Key Verification** popover, but her Transmitter Program reminds her to compare the printout content with the authoritative values displayed by the Transmitter Program. Alice realizes she hasn't done that, so she presses the <kbd>I&nbsp;forgot</kbd> button.
 
-![4_alices_fingerprint_check_reminder.png](images/6_public_key/2_fingerprints_f2f/4_alices_fingerprint_check_reminder.png)
+![4_alices_fingerprint_check_reminder.jpg](images/6_public_key/2_fingerprints_f2f/4_alices_fingerprint_check_reminder.jpg)
 
 Alice then compares the printout against the values on the Transmitter Program.
 
@@ -64,7 +64,7 @@ Once she's verified the fingerprint printout is correct, she presses the <kbd>Cl
 
 Alice then writes the truncated TFC addresses of Bob and her profile for Bob onto the printout. Both Alice and Bob cut the fingerprints out of the paper along the outer edges and optionally fold the paper along the dashed line.
 
-![6_alice_marks_addresses.png](images/6_public_key/2_fingerprints_f2f/6_alice_marks_addresses.png)
+![6_alice_marks_addresses.jpg](images/6_public_key/2_fingerprints_f2f/6_alice_marks_addresses.jpg)
 
 
 ## Comparison of fingerprints during the meeting
@@ -73,14 +73,14 @@ Alice then writes the truncated TFC addresses of Bob and her profile for Bob ont
 
 During the meeting, Alice and Bob compare the fingerprints to make sure they are identical. 
 
-![7_alice_and_bob_compare_side_by_side.png](images/6_public_key/2_fingerprints_f2f/7_alice_and_bob_compare_side_by_side.png)
+![7_alice_and_bob_compare_side_by_side.jpg](images/6_public_key/2_fingerprints_f2f/7_alice_and_bob_compare_side_by_side.jpg)
 
 
 ### Comparison via light inspection
 
 Alice and BOb do not have to spend time verifying the fingerprints out loud. The fingerprints are sorted so that the smaller numerical value is above. This means they only have to overlay the fingerprints and hold them up to the light. As paper is translucent, they can quickly see if the numbers align perfectly. Cutting and folding the fingerprint cards carefully helps aligning them during the inspection.
 
-![8_folded_fp_cards.png](images/6_public_key/2_fingerprints_f2f/8_folded_fp_cards.png)
+![8_folded_fp_cards.jpg](images/6_public_key/2_fingerprints_f2f/8_folded_fp_cards.jpg)
 
 
 ## Fingerprint mismatch
@@ -97,4 +97,4 @@ If, on the other hand, they had been under a man-in-the-middle attack, the overl
 
 After successful verification, once Alice and Bob get back to their homes/offices, they can set the fingerprint verification level to `10` (or `-1` if the fingerprints did not match).
 
-![10_alice_marks_fp_level_at_10.png](images/6_public_key/2_fingerprints_f2f/10_alice_marks_fp_level_at_10.png)
+![10_alice_marks_fp_level_at_10.jpg](images/6_public_key/2_fingerprints_f2f/10_alice_marks_fp_level_at_10.jpg)

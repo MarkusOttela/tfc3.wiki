@@ -9,25 +9,25 @@ TFC's emoji browser allows easy searching, bookmarking, and navigation of emojis
 
 You can find the emoji browser next to the message input box.
 
-![0_emoji_browser_location.png](images/8_messages/1_emoji_browser/0_emoji_browser_location.png)
+![0_emoji_browser_location.jpg](images/8_messages/1_emoji_browser/0_emoji_browser_location.jpg)
 
 ## Overview
 
 The left pane of the emoji browser shows categories, and the right side has the emojis.
 
-![1_emoji_browser_content.png](images/8_messages/1_emoji_browser/1_emoji_browser_content.png)
+![1_emoji_browser_content.jpg](images/8_messages/1_emoji_browser/1_emoji_browser_content.jpg)
 
 ## Search
 
 When the emoji browser is open, typing will automatically enter text into the search box that filters visible emojis by keyword.
 
-![2_search.png](images/8_messages/1_emoji_browser/2_search.png)
+![2_search.jpg](images/8_messages/1_emoji_browser/2_search.jpg)
 
 ## Skin color options
 
 Holding down the mouse button over an emoji allows you to select between skin color options.
 
-![3_skin_color_options.png](images/8_messages/1_emoji_browser/3_skin_color_options.png)
+![3_skin_color_options.jpg](images/8_messages/1_emoji_browser/3_skin_color_options.jpg)
 
 ## Emoji favorites
 
@@ -39,13 +39,13 @@ Holding <kbd>Shift</kbd> allows you to toggle emojis as favorites. Favorited emo
 
 Pressing the <kbd>⇄</kbd> button next to the Favorites title allows you to drag and drop emojis into your preferred order.
 
-![5_emoji_rearrange.png](images/8_messages/1_emoji_browser/5_emoji_rearrange.png)
+![5_emoji_rearrange.jpg](images/8_messages/1_emoji_browser/5_emoji_rearrange.jpg)
 
 ## Quick menu
 
 Typing `:<search term>` into the conversation will show you the available options. Use the <kbd>↑</kbd> and <kbd>↓</kbd> keys to select the emoji and press <kbd>Enter</kbd> to add it to the message.
 
-![6_quick_menu.png](images/8_messages/1_emoji_browser/6_quick_menu.png)
+![6_quick_menu.jpg](images/8_messages/1_emoji_browser/6_quick_menu.jpg)
 
 
 ## Keyboard shortcuts

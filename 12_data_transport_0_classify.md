@@ -30,25 +30,25 @@ In this example, Alice imports a file (a cargo manifest) to her Destination Comp
 
 Alice starts the import by clicking <kbd>Classify</kbd> in the <kbd>≡</kbd> menu and authenticating if necessary.
 
-![0_alice_presses_classify.png](images/12_data_transport/0_classify/0_alice_presses_classify.png)
+![0_alice_presses_classify.jpg](images/12_data_transport/0_classify/0_alice_presses_classify.jpg)
 
 ## 2. Alice selects the file in the Relay Program
 
 Alice's Relay Program opens a file selection window. She navigates to the desired directory, clicks on the file, and then presses the <kbd>Open</kbd> button.
 
-![1_alice_selects_the_file_on_networker.png](images/12_data_transport/0_classify/1_alice_selects_the_file_on_networker.png)
+![1_alice_selects_the_file_on_networker.jpg](images/12_data_transport/0_classify/1_alice_selects_the_file_on_networker.jpg)
 
 ## 3. Alice confirms the selection
 
 The Relay Program prompts Alice to confirm the file she wants to upload to the Destination Computer. Alice presses the <kbd>Yes</kbd> button.
 
-![2_relay_asks_for_confirmation.png](images/12_data_transport/0_classify/2_relay_asks_for_confirmation.png)
+![2_relay_asks_for_confirmation.jpg](images/12_data_transport/0_classify/2_relay_asks_for_confirmation.jpg)
 
 
 ## 4. Destination Computer opens the file directory
 
 Once the file has been uploaded to the Destination Computer, the Receiver Program opens the directory in the default file manager.
 
-![3_destination_computer_displays_the_file_dir.png](images/12_data_transport/0_classify/3_destination_computer_displays_the_file_dir.png)
+![3_destination_computer_displays_the_file_dir.jpg](images/12_data_transport/0_classify/3_destination_computer_displays_the_file_dir.jpg)
 
 This completes the file import.

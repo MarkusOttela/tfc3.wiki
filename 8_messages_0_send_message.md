@@ -9,7 +9,7 @@ Sending a message in TFC is not that different from sending a message in other m
 
 Typing a long message into the small input box isn't ideal.
 
-![0_narrow_input_box.png](images/8_messages/0_send_message/0_narrow_input_box.png)
+![0_narrow_input_box.jpg](images/8_messages/0_send_message/0_narrow_input_box.jpg)
 
 For longer messages, you can drag the message box taller by the accent-colored grip...
 
@@ -17,14 +17,14 @@ For longer messages, you can drag the message box taller by the accent-colored g
 
 ...until the message input box jumps out of its groove.
 
-![2_wide_input_box.png](images/8_messages/0_send_message/2_wide_input_box.png)
+![2_wide_input_box.jpg](images/8_messages/0_send_message/2_wide_input_box.jpg)
 
 
 ## Received messages
 
 The received messages will appear in the conversation window of the Receiver Program. If a different conversation is active, the Receiver Program will display a notification about the incoming message.
 
-![2_received_message.png](images/8_messages/0_send_message/2_received_message.png)
+![2_received_message.jpg](images/8_messages/0_send_message/2_received_message.jpg)
 
 >[!Tip]
 >You can control the notification duration from the Transmitter Program's settings, and you can disable notifications for specific contacts from the Contact Settings.
@@ -41,11 +41,11 @@ Whisper messages are messages that automatically request the contact not to log 
 
 To send a whisper message, you can either press <kbd>Alt</kbd>+<kbd>Enter</kbd> or right-click the send button...
 
-![3_whisper_menu_button.png](images/8_messages/0_send_message/3_whisper_menu_button.png)
+![3_whisper_menu_button.jpg](images/8_messages/0_send_message/3_whisper_menu_button.jpg)
 
 ...and click the <kbd>Whisper</kbd> button.
 
-![4_whisper_message.png](images/8_messages/0_send_message/4_whisper_message.png)
+![4_whisper_message.jpg](images/8_messages/0_send_message/4_whisper_message.jpg)
 
 The whisper messages have a dashed line around them.
 
@@ -62,24 +62,24 @@ TFC allows you to schedule messages.
 
 To schedule a message, write it normally in the message input box and then right-click the <kbd>Send</kbd> button and click the <kbd>Schedule</kbd> button.
 
-![5_schedule_button.png](images/8_messages/0_send_message/5_schedule_button.png)
+![5_schedule_button.jpg](images/8_messages/0_send_message/5_schedule_button.jpg)
 
 This opens a popover that allows you to select the date and time for the active OS time zone. Once you've set the date and time, click the <kbd>Schedule</kbd> button.
 
-![6_schedule_datetime.png](images/8_messages/0_send_message/6_schedule_datetime.png)
+![6_schedule_datetime.jpg](images/8_messages/0_send_message/6_schedule_datetime.jpg)
 
 If there are scheduled messages for a conversation, the Transmitter Program will display a button with a clock icon in the message input bar.
 
-![7_schedule_timer_button.png](images/8_messages/0_send_message/7_schedule_timer_button.png)
+![7_schedule_timer_button.jpg](images/8_messages/0_send_message/7_schedule_timer_button.jpg)
 
 Clicking the button will display the view with scheduled messages. Right-clicking a scheduled message shows the context menu from which you can either send the message immediately, reschedule it, or delete it.
 
-![8_scheduled_messages_view.png](images/8_messages/0_send_message/8_scheduled_messages_view.png)
+![8_scheduled_messages_view.jpg](images/8_messages/0_send_message/8_scheduled_messages_view.jpg)
 
 Rescheduling the message will show the date and time picker again.
 
-![9_reschedule.png](images/8_messages/0_send_message/9_reschedule.png)
+![9_reschedule.jpg](images/8_messages/0_send_message/9_reschedule.jpg)
 
 Once the timer expires, the message is sent automatically. If there are no more scheduled messages, the clock icon will disappear.
 
-![10_sent_scheduled_message.png](images/8_messages/0_send_message/10_sent_scheduled_message.png)
+![10_sent_scheduled_message.jpg](images/8_messages/0_send_message/10_sent_scheduled_message.jpg)

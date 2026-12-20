@@ -9,7 +9,7 @@ The Relay Program allows you to view the Tor circuits between you and your conta
 
 The default view merely displays whether the Relay Program has managed to establish Tor circuits for incoming and outgoing messages.
 
-![0_tor_circuits_masked.png](images/13_misc/6_tor_circuits/0_tor_circuits_masked.png)
+![0_tor_circuits_masked.jpg](images/13_misc/6_tor_circuits/0_tor_circuits_masked.jpg)
 
 ## Unmasked view
 
@@ -26,4 +26,4 @@ Pressing the `Show` buttons will reveal the Tor nodes through which the traffic 
 >**NEVER show these to your contacts or third parties, and NEVER reveal them while streaming or sharing your desktop!**
 
 
-![1_tor_circuits_unmasked.png](images/13_misc/6_tor_circuits/1_tor_circuits_unmasked.png)
+![1_tor_circuits_unmasked.jpg](images/13_misc/6_tor_circuits/1_tor_circuits_unmasked.jpg)

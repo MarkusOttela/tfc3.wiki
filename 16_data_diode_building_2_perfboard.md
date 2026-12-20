@@ -93,7 +93,7 @@
 
 The circuit diagram for the data diode is as follows:
 
-![data_diode_circuit_diagram.png](images/shared/data_diode_circuit_diagram.png)
+![data_diode_circuit_diagram.jpg](images/shared/data_diode_circuit_diagram.jpg)
 
 <sup>The circuit design is based on the [USB-TTL-USB Data Diode (version 16.10.a) by someone using the pseudonym Sancho_P](https://imgur.com/a/5Cv19). The design is modified and used under the [GNU FDL v1.3](https://www.gnu.org/licenses/fdl-1.3.html).</sup>
 
@@ -104,7 +104,7 @@ The circuit diagram for the data diode is as follows:
 
 Ensure the spacing between the capacitor leads is three pin pitches. Use needle-nose pliers to bend the leads if necessary.
 
-![1_proper_capacitor_lead_width.png](images/16_data_diode_building/2_perfboard/1_proper_capacitor_lead_width.png)
+![1_proper_capacitor_lead_width.jpg](images/16_data_diode_building/2_perfboard/1_proper_capacitor_lead_width.jpg)
 
 The image below shows a preview of each jumper wire assembled in its place. You should cut them one by one.
 
@@ -249,7 +249,7 @@ If you want, you can optionally create an [inspectable tamper barrier](https://m
 
 The data diode is now complete. All that's left to do is connect the data diode between the Source, Destination, and Networked Computers.
 
-![6_hardware_layout.png](images/16_data_diode_building/2_perfboard/6_hardware_layout.png)
+![6_hardware_layout.jpg](images/16_data_diode_building/2_perfboard/6_hardware_layout.jpg)
 
 >[!Tip]
 >**Strain relief**<br/>

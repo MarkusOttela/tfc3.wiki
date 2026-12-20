@@ -58,7 +58,7 @@ The installer is fully automatic and will notify you when the installation compl
 ![](https://www.cs.helsinki.fi/u/oottela/wiki/installation/2.png)<br>
 
 ### 4. Launch the Local testing configuration
-<img src="images/17_installation/local_testing_launcher_options.png" width="20%" align="right">
+<img src="images/17_installation/local_testing_launcher_options.jpg" width="20%" align="right">
 
 ### Local testing launcher layouts
 
@@ -96,8 +96,8 @@ Program, and between Relay and Receiver Program. It automatically orients the di
 Rx end depending on whether the user chooses the `LR` or `RL` configuration. Please note that the data diode simulators 
 do not provide any of the endpoint security guarantees the hardware data diodes do.
 
-*![](images/17_installation/local_testing_dd_sim.png)<br>*
+*![](images/17_installation/local_testing_dd_sim.jpg)<br>*
 
 The rendering below displays the basic differences between the two layouts.
 
-![](images/17_installation/local_testing_config_compare.png)<br>
+![](images/17_installation/local_testing_config_compare.jpg)<br>

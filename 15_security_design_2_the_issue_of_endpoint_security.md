@@ -7,7 +7,7 @@ All programs, from secure messaging apps to operating systems, are written by im
 
 All proper end-to-end encrypted (E2EE) messaging systems store private key(s) exclusively on the user's device (endpoint). The holy grail of attacks against E2EE systems is [data exfiltration](https://en.wikipedia.org/wiki/Data_exfiltration), where sensitive data, namely the private keys or plaintext messages, are stolen from the endpoint. The attack is directed against the target system's [trusted computing base (TCB)](https://en.wikipedia.org/wiki/Trusted_computing_base), which is defined as the set of all parts that are critical to the security of that system. The overwhelming majority of TCBs are connected to networks, and compromising them with sufficiently sophisticated malware that exploits a [zero-day vulnerability](https://en.wikipedia.org/wiki/Zero-day_(computing)) can go undetected.
 
-![1_networked_tcb.png](images/15_security_design/1_networked_tcb.png)
+![1_networked_tcb.jpg](images/15_security_design/1_networked_tcb.jpg)
 
 The messaging system's protocol design determines how an attacker can use the exfiltrated keys. Static symmetric keys allow passive decryption of messages, and ephemeral key exchanges typically use long-term identity keys that can be used to conduct invisible man-in-the-middle (MITM) attacks.
 
@@ -31,7 +31,7 @@ Because software has limitations in preventing key exfiltration, hardware-isolat
 
 One approach to preventing exfiltration is to generate and store keys and perform cryptographic operations in a [secure cryptoprocessor](https://en.wikipedia.org/wiki/Secure_cryptoprocessor) of a smart card or a [hardware security module (HSM)](https://en.wikipedia.org/wiki/Hardware_security_module). These systems have rigorous security designs that significantly reduce the number of vulnerabilities. For example, the [Hardware Encrypted COMSEC Bundle by Purism](https://puri.sm/posts/hardware-encrypted-comsec-bundle-by-purism/) encrypts messages inside a smart card. The reduced TCB helps prevent modification of cryptographic operations and exfiltration of keys. However, despite the best efforts of companies, it is practically impossible to verify that there are no vulnerabilities, that governments have not [bribed the company to insert backdoors](https://www.reuters.com/article/us-usa-security-rsa-idUSBRE9BJ1C220131220), or that government agencies do not [replace products shipped to customers](https://arstechnica.com/tech-policy/2014/05/photos-of-an-nsa-upgrade-factory-show-cisco-router-getting-implant/). The major issue is that even if the design of the smart card is perfect in every aspect, it does not guarantee the confidentiality of communication:
 
-![2_smartcard.png](images/15_security_design/2_smartcard.png)
+![2_smartcard.jpg](images/15_security_design/2_smartcard.jpg)
 
 Plaintext messages are still written using a keyboard connected to the insecure host computer. Thus, if an attacker has compromised the operating system and planted, e.g., a kernel- or API-based keylogger and screenlogger, plaintext messages can be accessed before encryption and after decryption. Malware can exfiltrate messages in real time or cache them for later exfiltration. Thus, while smart cards and HSMs are excellent when creating digital signatures, for example, they are not the solution for high-security messaging.
 
@@ -47,7 +47,7 @@ A rough outline of the attack is as follows:
   2. When an encrypted message is first received from a contact, the malware spreads to the air-gapped computer via the ciphertext transmission media, e.g., a thumb drive.
   3. The next time a message is sent to the contact, the malware covertly exfiltrates the private key and all captured keystrokes (including the password that protects the private key) using the transmission media to the networked computer controlled by the attacker.
 
-![3_airgapped_tcb.png](images/15_security_design/3_airgapped_tcb.png)
+![3_airgapped_tcb.jpg](images/15_security_design/3_airgapped_tcb.jpg)
 
 The primary tool for air-gapped messaging has always been PGP, which is problematic as it lacks forward secrecy: Once the private RSA key has been exfiltrated, all past and future messages protected by the key can be decrypted passively.
 
@@ -66,16 +66,16 @@ A simple air gap is clearly not enough. However, by carefully evaluating each st
 
 2. If the air-gapped computer of the recipient only receives ciphertexts from the network, an arbitrary number of ciphertexts can be imported to the air-gapped computer. As long as the used removable media are immediately destroyed after the ciphertext has been imported, no malware that propagates to the air-gapped receiver computer can use the removable media as a return channel to exfiltrate keys or plaintexts.
 
-![4_single_unidirectional_usb.png](images/15_security_design/4_single_unidirectional_usb.png)
+![4_single_unidirectional_usb.jpg](images/15_security_design/4_single_unidirectional_usb.jpg)
 
 The problem with this two-computers-per-endpoint approach, however, is that messages can be sent in only one direction. Human communication, however, is inherently bidirectional. The core idea of TFC is the realization that a separate set of computers can be added for replies...
 
-![5_dual_unidirectional_usb.png](images/15_security_design/5_dual_unidirectional_usb.png)
+![5_dual_unidirectional_usb.jpg](images/15_security_design/5_dual_unidirectional_usb.jpg)
 
 ...and that since the networked computers of the return channel can also be assumed to be compromised, a duplicate networked computer is not needed. The solution, therefore, is for each endpoint to have three separate computers: the TCB is split so that one computer only outputs ciphertexts and another only receives them. The third computer acts as a protocol converter that relays ciphertexts between the user's unidirectionally connected computers and the network.
 
 
-![6_combined_unidirectional_usb.png](images/15_security_design/6_combined_unidirectional_usb.png)
+![6_combined_unidirectional_usb.jpg](images/15_security_design/6_combined_unidirectional_usb.jpg)
 
 To make the split TCB suitable for real-time instant messaging, removable media must be replaced with a unidirectional data transmission link that relies on asynchronous data transmission over protocols such as UDP or UART. But how is unidirectionality guaranteed? Running only a listener program on the receiver computer does not provide high assurance: malware that propagates to that system can trivially add sender functionality to establish a return channel. The answer is to remove the return channel at the hardware level. However, features such as [auto MDI-X](https://en.wikipedia.org/wiki/Medium-dependent_interface) make it impossible to enforce unidirectional UDP transmission over plain Ethernet. A simpler transmission protocol is required, and for that, UART with TTL- or RS-232-level voltages fits perfectly.
 
@@ -97,7 +97,7 @@ The high security and cost of certified data diodes have motivated hardware hack
 
 The circuit diagram of TFC's data diode and completed build are shown below:
 
-![data_diode_circuit_diagram.png](images/shared/data_diode_circuit_diagram.png)
+![data_diode_circuit_diagram.jpg](images/shared/data_diode_circuit_diagram.jpg)
 
 ![data_diode_pcb.jpg](images/shared/data_diode_pcb.jpg)
 
@@ -112,7 +112,7 @@ The hardware configuration that combines the data diodes with a split TCB has im
 While data diodes have impressive security guarantees, their main issue is that they are not reliable data transfer tools, as the sending side gets no signal about a dropped or malformed packet. The mitigations to this problem are discussed later in this article.
 
 
-![7_split_tcb.png](images/15_security_design/7_split_tcb.png)
+![7_split_tcb.jpg](images/15_security_design/7_split_tcb.jpg)
 
 The data diodes in the illustration above are denoted by the standard diode symbol: Data can flow through them in the forward direction (indicated by the triangle-shaped arrowhead), but not in the reverse direction. The puzzled invader represents malware/an attacker unable to achieve its goal, that is, to propagate further and/or access sensitive content.
 
@@ -124,7 +124,7 @@ In TFC, the Source Computer, Networked Computer, and Destination Computer form t
 * From the user's Networker to the contacts' Networkers over Wi-Fi/Ethernet, and
 * From the Networker to the Destination Computer via another **waterfall**.
 <!--TODO: Add new rendering-->
-![waterfall_security.png](images/15_security_design/waterfall_security.png)
+![waterfall_security.jpg](images/15_security_design/waterfall_security.jpg)
 
 Secure use of TFC requires following an iron-clad rule for waterfall security: **Peripherals connected to some security domain must never be (re)connected to a higher security domain.**
 

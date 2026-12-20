@@ -13,22 +13,22 @@ In our example, Alice decides to enable logging with Bob. She first opens **Cont
 
 She then enables the Message logging toggle and presses the <kbd>Save</kbd> button.
 
-![0_enable_message_logging.png](images/8_messages/5_message_log/0_enable_message_logging.png)
+![0_enable_message_logging.jpg](images/8_messages/5_message_log/0_enable_message_logging.jpg)
 
 
 ## 2. Alice notifies Bob about it
 
 Alice notifies Bob about doing this to ensure Bob knows that forward secrecy is now limited.
 
-![1_alice_notifies_bob.png](images/8_messages/5_message_log/1_alice_notifies_bob.png)
+![1_alice_notifies_bob.jpg](images/8_messages/5_message_log/1_alice_notifies_bob.jpg)
 
 
 ## 3. Restoring history after restart
 
 When Alice restarts TFC, she can load the past history by clicking the <kbd>⋮</kbd> button and, after that, clicking the <kbd>Load&nbsp;History</kbd> button and authenticating if necessary.
 
-![2_post_restart_history_loading.png](images/8_messages/5_message_log/2_post_restart_history_loading.png)
+![2_post_restart_history_loading.jpg](images/8_messages/5_message_log/2_post_restart_history_loading.jpg)
 
 This loads the conversation history and displays it in her Transmitter and Receiver programs.
 
-![3_reloaded_history.png](images/8_messages/5_message_log/3_reloaded_history.png)
+![3_reloaded_history.jpg](images/8_messages/5_message_log/3_reloaded_history.jpg)

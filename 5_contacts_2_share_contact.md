@@ -19,11 +19,11 @@ Sharing a contact's TFC address with your other contacts can help them connect t
 
 First, right-click the contact whose address you want to share in the Transmitter Program's contact list and click the <kbd>Share&nbsp;this&nbsp;contact&nbsp;to...</kbd> button.
 
-![0_share_contact_location.png](images/5_contacts/2_share_contact/0_share_contact_location.png)
+![0_share_contact_location.jpg](images/5_contacts/2_share_contact/0_share_contact_location.jpg)
 
 Next, select the contact or group you want to share the address with. You can use the search field to narrow down the list of contacts. When you're done, click the <kbd>Share</kbd> button.
 
-![1_select_recipients.png](images/5_contacts/2_share_contact/1_select_recipients.png)
+![1_select_recipients.jpg](images/5_contacts/2_share_contact/1_select_recipients.jpg)
 
 
 ## When a contact shares someone's address with you
@@ -36,12 +36,12 @@ When your contact shares their contact's TFC address with you, you will see a ca
 >[!Tip]
 >Just like with contact requests and manually added contacts, you can click the card to get real-time typing feedback when adding the account to the Receiver Program.
 
-![2_new_contact.png](images/5_contacts/2_share_contact/2_new_contact.png)
+![2_new_contact.jpg](images/5_contacts/2_share_contact/2_new_contact.jpg)
 
 ### Pre-existing contact
 
 If, on the other hand, the shared contact already exists under the profile, you will get a different card:
 
-![3_existing_contact.png](images/5_contacts/2_share_contact/3_existing_contact.png)
+![3_existing_contact.jpg](images/5_contacts/2_share_contact/3_existing_contact.jpg)
 
 You do not need to take any action. If needed, you can click the accent-colored <kbd>?</kbd> buttons to ask the Receiver Program to identify the nicks associated with the accounts.

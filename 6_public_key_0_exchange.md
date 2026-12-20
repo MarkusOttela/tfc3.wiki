@@ -8,7 +8,7 @@ This article continues from where [Adding a contact](5_contacts_1_add_contact) l
 
 After Alice and Bob have added each other's TFC addresses and created the pending contacts, their Relay Programs connect to each other, perform a handshake, and exchange public keys created by their Transmitter Programs. TFC's key exchange requires entering the contact's public key into the user's Transmitter Program. The way the key exchange (now) works requires one user to type the public key first. In this case, it happened to be Bob. And so, Bob types the public key from his Relay Program to his Transmitter Program.
 
-![0_bob_receives_public_key.png](images/6_public_key/0_exchange/0_bob_receives_public_key.png)
+![0_bob_receives_public_key.jpg](images/6_public_key/0_exchange/0_bob_receives_public_key.jpg)
 
 > [!TIP]
 >**TYPING ASSISTS**<br/>
@@ -38,7 +38,7 @@ After Alice and Bob have added each other's TFC addresses and created the pendin
 > **Interruption support:**<br/>
 > All characters are immediately saved on disk, so you can close TFC at any point and continue where you left off when you closed the program.
 >
->![1_relay_feedback_and_transmitter_checksum.png](images/6_public_key/0_exchange/1_relay_feedback_and_transmitter_checksum.png)
+>![1_relay_feedback_and_transmitter_checksum.jpg](images/6_public_key/0_exchange/1_relay_feedback_and_transmitter_checksum.jpg)
 ><sup>**Note**: This screenshot is from different tutorial recording session, so the public key is different.</sup>
 >
 >**Clearing input**<br/>
@@ -56,23 +56,23 @@ After Alice and Bob have added each other's TFC addresses and created the pendin
 
 Once the public key is correctly typed, the Transmitter allows Bob to press the <kbd>OK</kbd> button to continue.
 
-![2_correct_public_key.png](images/6_public_key/0_exchange/2_correct_public_key.png)
+![2_correct_public_key.jpg](images/6_public_key/0_exchange/2_correct_public_key.jpg)
 
 ## 12. Transmitter Program shares encryption keys with Receiver Program
 
 Next, Bob's Transmitter Program will synchronize the encryption keys used to communicate with Alice with the Receiver Program. To ensure data is delivered all the way, the Transmitter Program asks Bob to type the **confirmation code** from the Receiver Program into the Transmitter Program's input field.
 
-![3_bob_types_confirmation_code.png](images/6_public_key/0_exchange/3_bob_types_confirmation_code.png)
+![3_bob_types_confirmation_code.jpg](images/6_public_key/0_exchange/3_bob_types_confirmation_code.jpg)
 
 Once the confirmation code has been entered, Bob's endpoint is ready, and he waits for Alice to complete typing the public key.
 
-![4_bob_is_done.png](images/6_public_key/0_exchange/4_bob_is_done.png)
+![4_bob_is_done.jpg](images/6_public_key/0_exchange/4_bob_is_done.jpg)
 
 ## 14. Alice types the public key and completes the key exchange
 
 While Bob works on the public key, Alice's Transmitter Program will tell her that Bob goes first and that it can take time before Bob is ready:
 
-![5_alice_wait_instruction.png](images/6_public_key/0_exchange/5_alice_wait_instruction.png)
+![5_alice_wait_instruction.jpg](images/6_public_key/0_exchange/5_alice_wait_instruction.jpg)
 
 Once Bob is done, Alice will receive the public key, and she will repeat the steps above to input the public key from the Relay Program into the Transmitter Program. After the keys have been delivered to her Receiver Program and Alice has typed the confirmation code, the key exchange is technically complete. **However**:
 

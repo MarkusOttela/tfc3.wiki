@@ -59,7 +59,7 @@ Measuring and cutting the jumper wires takes a surprisingly long time, so reserv
 | 2   | Solid-core hookup wire (red and black)                                                                                                    | [Any jumper wire kit](https://www.amazon.com/s?k=jumper+wire+kit+U+shape)                                                                                                                                                                                                                                                                                                            | You can also make your own                              |
 | 3   | USB-to-TTL adapter                                                                                                                        | [Delock (USB-A)](https://www.delock.com/produkt/83784/merkmale.html?g=3TTL_1_2),<br/> [Waveshare (USB-A)](https://www.waveshare.com/product/usb-to-ttl-c.htm),<br/> [SparkFun (USB-A)](https://www.sparkfun.com/usb-to-ttl-serial-cable-5v-vcc.html),<br/> [FTDI (USB-A)](https://ftdichip.com/products/ttl-232r-5v/), or<br/> [FTDI (USB-C)](https://www.adafruit.com/product/4364) |                                                         |
 
-![0_required_parts.png](images/16_data_diode_building/1_breadboard/0_required_parts.png)
+![0_required_parts.jpg](images/16_data_diode_building/1_breadboard/0_required_parts.jpg)
 
 >[!Important]
 >**Selecting the USB-to-TTL serial cable**
@@ -92,7 +92,7 @@ Measuring and cutting the jumper wires takes a surprisingly long time, so reserv
 
 The circuit diagram for the data diode is as follows:
 
-![data_diode_circuit_diagram.png](images/shared/data_diode_circuit_diagram.png)
+![data_diode_circuit_diagram.jpg](images/shared/data_diode_circuit_diagram.jpg)
 
 <sup>The circuit design is based on the [USB-TTL-USB Data Diode (version 16.10.a) by someone using the pseudonym Sancho_P](https://imgur.com/a/5Cv19). The design is modified and used under the [GNU FDL v1.3](https://www.gnu.org/licenses/fdl-1.3.html).</sup>
 
@@ -108,7 +108,7 @@ The circuit diagram for the data diode is as follows:
 
 Start the assembly of the data diode by placing the optocouplers on the breadboard as depicted. Notice that the orientation marks of the optocouplers (highlighted with blue circles) point in opposite directions.
 
-![1_optocoupler_orientation.png](images/16_data_diode_building/1_breadboard/1_optocoupler_orientation.png)
+![1_optocoupler_orientation.jpg](images/16_data_diode_building/1_breadboard/1_optocoupler_orientation.jpg)
 
 
 ---
@@ -134,7 +134,7 @@ Add jumper wires to connect the Networked Computer side's
 
 Ensure the spacing between the capacitor leads is three pin pitches. Use needle-nose pliers to bend the leads if necessary.
 
-![4_proper_capacitor_lead_width.png](images/16_data_diode_building/1_breadboard/4_proper_capacitor_lead_width.png)
+![4_proper_capacitor_lead_width.jpg](images/16_data_diode_building/1_breadboard/4_proper_capacitor_lead_width.jpg)
 
 Place the capacitors on each side of both optocouplers.
 
@@ -183,7 +183,7 @@ If you want, you can optionally create an [inspectable tamper barrier](https://m
 
 The data diode is now complete. All that's left to do is connect the data diode between the Source, Destination, and Networked Computers.
 
-![Hardware layout](images/16_data_diode_building/1_breadboard/8_hardware_layout.png)
+![Hardware layout](images/16_data_diode_building/1_breadboard/8_hardware_layout.jpg)
 
 >[!Tip]
 >**Strain relief**<br/>

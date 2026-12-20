@@ -11,7 +11,7 @@ To thwart hardware keyloggers, the Transmitter Program offers an on-screen keybo
 
 The on-screen keyboard can be opened by clicking the <kbd>On-Screen&nbsp;Keyboard</kbd> button in the <kbd>≡</kbd> menu.
 
-![0_osk_location.png](images/13_misc/2_osk/0_osk_location.png)
+![0_osk_location.jpg](images/13_misc/2_osk/0_osk_location.jpg)
 
 ## The on-screen keyboard
 
@@ -26,7 +26,7 @@ zxcvbnm,.<>/?£
 
 The keyboard works only for typing messages to contacts.
 
-![1_osk_overview.png](images/13_misc/2_osk/1_osk_overview.png)
+![1_osk_overview.jpg](images/13_misc/2_osk/1_osk_overview.jpg)
 
 ## Security features
 

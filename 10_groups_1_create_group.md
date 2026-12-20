@@ -42,7 +42,7 @@ The nodes contain the truncated TFC address of each member. Next to each member 
 
 Pressing that sends a command to the Receiver Program that identifies who that address belongs to:
 
-![3_whois_command.png](images/10_groups/create_group/3_whois_command.png)
+![3_whois_command.jpg](images/10_groups/create_group/3_whois_command.jpg)
 
 
 ## 4. Invited members join the group

@@ -72,7 +72,7 @@ Alice launches the [Tails](https://tails.net/) operating system from yet another
 
 She then copies the PSK file from the **unsafe thumb drive** (orange in the image below) to her **import thumb drive** (green in the image below).
 
-![6_psk_key_copy.png](images/7_psk/thumb%20drives/6_psk_key_copy.png)
+![6_psk_key_copy.jpg](images/7_psk/thumb%20drives/6_psk_key_copy.jpg)
 
 >[!Tip]
 >To ensure the data gets copied, make sure to remove the USB drive safely with the file manager's **eject drive** button.
@@ -86,7 +86,7 @@ Next, Alice puts the **unsafe thumb drive** away so she can't accidentally conne
 
 Next, Alice inserts her **import thumb drive** into the Destination Computer and presses the <kbd>Start&nbsp;Contact&nbsp;PSK&nbsp;Import</kbd> button in Bob's chat in her Transmitter Program.
 
-![7_alice_clicks_start_contact_psk_import.png](images/7_psk/thumb%20drives/7_alice_clicks_start_contact_psk_import.png)
+![7_alice_clicks_start_contact_psk_import.jpg](images/7_psk/thumb%20drives/7_alice_clicks_start_contact_psk_import.jpg)
 
 This opens the **Select Contact's PSK File** dialogue in her Receiver Program.
 
@@ -95,14 +95,14 @@ This opens the **Select Contact's PSK File** dialogue in her Receiver Program.
 
 Alice navigates to the PSK file in the **Select Contact's PSK File** dialogue and presses the <kbd>Open</kbd> button.
 
-![8_alice_selects_psk_file_on_destination_computer.png](images/7_psk/thumb%20drives/8_alice_selects_psk_file_on_destination_computer.png)
+![8_alice_selects_psk_file_on_destination_computer.jpg](images/7_psk/thumb%20drives/8_alice_selects_psk_file_on_destination_computer.jpg)
 
 
 ## 5. Alice enters the PSK protection password
 
 Alice then enters the PSK password she received from Bob into the Password input popover displayed by her Receiver Program and presses the <kbd>OK</kbd> button.
 
-![9_alice_enters_psk_password.png](images/7_psk/thumb%20drives/9_alice_enters_psk_password.png)
+![9_alice_enters_psk_password.jpg](images/7_psk/thumb%20drives/9_alice_enters_psk_password.jpg)
 
 If the password was correctly entered, the Receiver Program displays the confirmation code to Alice.
 
@@ -111,14 +111,14 @@ If the password was correctly entered, the Receiver Program displays the confirm
 
 Alice types the confirmation code displayed by the Receiver Program into her Transmitter Program. This lets the Transmitter Program know she has successfully imported Bob's keys.
 
-![10_alice_types_psk_import_confirmation_code.png](images/7_psk/thumb%20drives/10_alice_types_psk_import_confirmation_code.png)
+![10_alice_types_psk_import_confirmation_code.jpg](images/7_psk/thumb%20drives/10_alice_types_psk_import_confirmation_code.jpg)
 
 
 ## 7. Transmitter Program reminds Alice to destroy the PSK thumb drive
 
 Once Alice has read the reminder, she can close the reminder by pressing the <kbd>Close</kbd> button.
 
-![11_alice_closes_psk_destroy_reminder.png](images/7_psk/thumb%20drives/11_alice_closes_psk_destroy_reminder.png)
+![11_alice_closes_psk_destroy_reminder.jpg](images/7_psk/thumb%20drives/11_alice_closes_psk_destroy_reminder.jpg)
 
 
 ## 8. Alice sets the PSK exchange trust level
@@ -131,7 +131,7 @@ Similar to public keys, PSKs also have a key trust level with three adjustment l
 
 Since Alice met Bob face-to-face, she sets the slider to 10, presses the <kbd>Save</kbd> button, and authenticates if necessary.
 
-![12_alice_sets_psk_trust_level.png](images/7_psk/thumb%20drives/12_alice_sets_psk_trust_level.png)
+![12_alice_sets_psk_trust_level.jpg](images/7_psk/thumb%20drives/12_alice_sets_psk_trust_level.jpg)
 
 
 ## 9. Alice destroys the PSK thumb drives and the passwords

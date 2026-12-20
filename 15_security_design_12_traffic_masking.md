@@ -9,7 +9,7 @@ TFC offers two tiers of traffic masking to hide metadata about the communication
 
 TCB-to-TCB traffic masking is an opt-in security measure where the user locks one conversation to send messages, files, and commands at a constant rate to receiving devices. The benefit of this is that it hides when the user is using TFC, how many messages they send and on what schedule, and whether they're sending a message or a file to the contact. The downside of this is that hiding usage requires disabling all commands that would reveal when TFC is being used.
 
-![15_traffic_masking.png](images/15_security_design/15_traffic_masking.png)
+![15_traffic_masking.jpg](images/15_security_design/15_traffic_masking.jpg)
 
 Under the hood, the Transmitter Program handles traffic masking with five processes: an input process, a sender process, two noise packet generator processes, and a logging process. The input process adds headers and padding to message, file, and command assembly packets and places them into either the message, file, or command queue. The noise processes fill noise queues with noise packets. Both the input process and the noise packet generator processes place identical tuples of data into the queues.
 

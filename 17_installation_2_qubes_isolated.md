@@ -25,7 +25,7 @@ Before installing TFC, you should update both [dom0](https://doc.qubes-os.org/en
 
 This can be done via `Start Menu` → `⛭-menu` → `Qubes Tools` → `Qubes Update`.
 
-![0_qubes_update_launch.png](images/17_installation/1_qubes_isolated/0_qubes_update_launch.png)
+![0_qubes_update_launch.jpg](images/17_installation/1_qubes_isolated/0_qubes_update_launch.jpg)
 
 Next, select the Qubes with updates and press <kbd>Update</kbd>.
 
@@ -36,7 +36,7 @@ Next, select the Qubes with updates and press <kbd>Update</kbd>.
 
 Create new VMs via `Start Menu` → `⛭-menu` → `Qubes Tools` → `Create New Qube`.
 
-![2_create_new_qube.png](images/17_installation/1_qubes_isolated/2_create_new_qube.png)
+![2_create_new_qube.jpg](images/17_installation/1_qubes_isolated/2_create_new_qube.jpg)
 
 For all three Qubes that you create:
 
@@ -52,7 +52,7 @@ For all three Qubes that you create:
 | Networker VM   | `TFC-Networker`   | Red    |
 | Destination VM | `TFC-Destination` | Yellow |
 
-![3_tfc_source_creation.png](images/17_installation/1_qubes_isolated/3_tfc_source_creation.png)
+![3_tfc_source_creation.jpg](images/17_installation/1_qubes_isolated/3_tfc_source_creation.jpg)
 
 > [!Warning]
 > The VM names are hard-coded into TFC. Use the **exact same names** for your TFC VMs.
@@ -68,7 +68,7 @@ For all three Qubes that you create:
 
 **4.1.** Open Tor Browser via `Start Menu` → `Apps` → `anon-whonix` → `Tor Browser (AnonDist)`.
 
-![4_open_tor_browser_in_disposable_vm.png](images/17_installation/1_qubes_isolated/4_open_tor_browser_in_disposable_vm.png)
+![4_open_tor_browser_in_disposable_vm.jpg](images/17_installation/1_qubes_isolated/4_open_tor_browser_in_disposable_vm.jpg)
 
 **4.2.** Open [this installation guide](https://github.com/MarkusOttela/tfc3/wiki/17_installation_2_qubes_isolated) in Tor Browser and scroll down to the one-liners below.
 
@@ -79,7 +79,7 @@ For all three Qubes that you create:
 
 For each TFC VM in `Start Menu` → `Apps`, click `Xfce Terminal`. This launches each VM and opens the terminal.
 
-![6_open_source_vm_terminal.png](images/17_installation/1_qubes_isolated/6_open_source_vm_terminal.png)
+![6_open_source_vm_terminal.jpg](images/17_installation/1_qubes_isolated/6_open_source_vm_terminal.jpg)
 
 >[!Tip]
 >**Copy-pasting the one-liner**<br/>
@@ -119,7 +119,7 @@ The installation of TFC on the three VMs takes a few minutes. In the meantime, y
 
 `Start Menu` → `⛭-menu` → `Other` → `Xfce Terminal`.
 
-![8_dom0_terminal_location.png](images/17_installation/1_qubes_isolated/8_dom0_terminal_location.png)
+![8_dom0_terminal_location.jpg](images/17_installation/1_qubes_isolated/8_dom0_terminal_location.jpg)
 
 In the `dom0` terminal, type the two commands below. These commands set the policies that allow the VMs to talk to one another over qrexec.
 
@@ -139,17 +139,17 @@ In the `dom0` terminal, type the two commands below. These commands set the poli
 
 **7.1.** Open `Qube Manager` via `Start Menu` → `⛭-menu` → `Qubes Tools` → `Qube Manager`.
 
-![10_qube_manager_location.png](images/17_installation/1_qubes_isolated/10_qube_manager_location.png)
+![10_qube_manager_location.jpg](images/17_installation/1_qubes_isolated/10_qube_manager_location.jpg)
 
 **7.2.** Repeat the following steps for the VMs:
 
 In the `Qube Manager`, right-click the VM name and select `Settings`.
 
-![11_qube_settings_location.png](images/17_installation/1_qubes_isolated/11_qube_settings_location.png)
+![11_qube_settings_location.jpg](images/17_installation/1_qubes_isolated/11_qube_settings_location.jpg)
 
 For the `TFC-Source` and `TFC-Destination` VMs, set the `Net qube` to `(none)` under the `Basic` tab.
 
-![12_disable_net_qube.png](images/17_installation/1_qubes_isolated/12_disable_net_qube.png)
+![12_disable_net_qube.jpg](images/17_installation/1_qubes_isolated/12_disable_net_qube.jpg)
 
 For all Qubes, under the `Applications` tab,
   1. Press the `Refresh applications` button.
@@ -158,7 +158,7 @@ For all Qubes, under the `Applications` tab,
   4. Press the `>` button to add TFC to the `Selected` applications list (on the right).
   5. Finally, press `OK` to save changes and close the VM settings.
 
-![13_applications_tab.png](images/17_installation/1_qubes_isolated/13_applications_tab.png)
+![13_applications_tab.jpg](images/17_installation/1_qubes_isolated/13_applications_tab.jpg)
 
 >[!Caution]
 >Double-check at this point that both the `TFC-Source` and `TFC-Destination` VMs have the `Net qube` set to `(none)`. This ensures the VMs that contain secret keys are properly isolated from the internet.
@@ -171,7 +171,7 @@ For all Qubes, under the `Applications` tab,
 
 You can now launch TFC from the dedicated launcher under each TFC VM in the Qubes' `Applications` menu.
 
-![14_launcher_in_menu.png](images/17_installation/1_qubes_isolated/14_launcher_in_menu.png)
+![14_launcher_in_menu.jpg](images/17_installation/1_qubes_isolated/14_launcher_in_menu.jpg)
 
 You can also launch TFC by entering
 
@@ -198,4 +198,4 @@ When launched, TFC programs attempt to automatically adjust their window sizes a
 >This is very important because if malware were to try to jump over the isolation, it is very likely that the clipboard
 >would contain a different amount of data to fit some malicious payload.
 >
->![17_qubes_clipboard_content.png](images/17_installation/1_qubes_isolated/17_qubes_clipboard_content.png)
+>![17_qubes_clipboard_content.jpg](images/17_installation/1_qubes_isolated/17_qubes_clipboard_content.jpg)

@@ -10,7 +10,7 @@ TFC is mainly controlled from the Transmitter Program's settings. Changing the s
 
 To open the Transmitter Program's settings, click <kbd>Settings</kbd> in the <kbd>≡</kbd> menu.
 
-![0_settings_location.png](images/14_tfc_settings/transmitter_settings/0_settings_location.png)
+![0_settings_location.jpg](images/14_tfc_settings/transmitter_settings/0_settings_location.jpg)
 
 
 ## User Interface

@@ -5,15 +5,15 @@
 
 TFC's session can be locked by clicking the lock icons in the top headers of the Transmitter and Receiver Programs.
 
-![0_lock_screen_button_location.png](images/13_misc/3_lock_screen/0_lock_screen_button_location.png)
+![0_lock_screen_button_location.jpg](images/13_misc/3_lock_screen/0_lock_screen_button_location.jpg)
 
 Clicking the Transmitter Program's lock button will lock both the Transmitter Program and the Receiver Program.
 
-![1_transmitter_lock_button.png](images/13_misc/3_lock_screen/1_transmitter_lock_button.png)
+![1_transmitter_lock_button.jpg](images/13_misc/3_lock_screen/1_transmitter_lock_button.jpg)
 
 Clicking the Receiver Program's lock button only locks the Receiver Program. The button is mainly used in case there's a packet drop.
 
-![2_receiver_lock_button.png](images/13_misc/3_lock_screen/2_receiver_lock_button.png)
+![2_receiver_lock_button.jpg](images/13_misc/3_lock_screen/2_receiver_lock_button.jpg)
 
 
 ## Auto-locking

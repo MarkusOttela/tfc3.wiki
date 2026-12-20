@@ -31,7 +31,7 @@ After the new password is entered twice successfully, the programs find the appr
 
 You can press the <kbd>Generate&nbsp;Password</kbd> button to generate a secure 10-word passphrase. After pressing the button, move the accent colored slider to reveal the password. Keep the password as dim as possible, and write it down so you can over time memorize it. Triple-check that you wrote it correctly as you can't access it after pressing <kbd>Done</kbd>. Keep the password in a safe or in your wallet, and move it to a more secure location, or dispose of it as soon as you have memorized it. 
 
-![1_generate_master_password.png](images/1_master_password/1_generate_master_password.png)
+![1_generate_master_password.jpg](images/1_master_password/1_generate_master_password.jpg)
 
 
 ## Login

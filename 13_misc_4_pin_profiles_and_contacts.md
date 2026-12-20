@@ -7,14 +7,14 @@
 
 You can pin profiles by right-clicking the profile and clicking the <kbd>Pin&nbsp;Profile</kbd> button. A pinned profile will have an <kbd>Unpin&nbsp;Profile</kbd> button instead. 
 
-![0_pin_profile.png](images/13_misc/4_pin_profiles_and_contacts/0_pin_profile.png)
+![0_pin_profile.jpg](images/13_misc/4_pin_profiles_and_contacts/0_pin_profile.jpg)
 
 
 ## Pinning conversations
 
 You can pin conversations by right-clicking the conversation and clicking the <kbd>Pin&nbsp;Conversation</kbd> button. A pinned conversation will have an <kbd>Unpin&nbsp;Conversation</kbd> button instead.
 
-![2_pin_conversation.png](images/13_misc/4_pin_profiles_and_contacts/2_pin_conversation.png)
+![2_pin_conversation.jpg](images/13_misc/4_pin_profiles_and_contacts/2_pin_conversation.jpg)
 
 ## Sorting profiles and conversations
 
@@ -24,4 +24,4 @@ You can drag and drop conversations into the desired order using the mouse. The 
 >Naturally, pinned and non-pinned conversations are sortable only within their own groups.
 
 
-![3_sorting_conversations.png](images/13_misc/4_pin_profiles_and_contacts/3_sorting_conversations.png)
+![3_sorting_conversations.jpg](images/13_misc/4_pin_profiles_and_contacts/3_sorting_conversations.jpg)

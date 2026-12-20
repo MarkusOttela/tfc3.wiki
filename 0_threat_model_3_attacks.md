@@ -47,7 +47,7 @@ Because the consequences of key exfiltration are so severe, it's VITAL to follow
 
 A compromised Receiver Program could display to the user a message from their contact such as
 
-![Hey Alice, add my friend Charlie: iejrqgir72rma7lgsdm5v7fe65brxlecy2ypo2mxcl2tz3dixqkhuiad](images/0_threat_model/address_based_exfiltration.png)
+![Hey Alice, add my friend Charlie: iejrqgir72rma7lgsdm5v7fe65brxlecy2ypo2mxcl2tz3dixqkhuiad](images/0_threat_model/address_based_exfiltration.jpg)
 
 where the displayed TFC address is actually the `Local Key` encoded as an Onion Address. This encoding is trivally done because
   * The Local Key is (again) a 256-bit value, and
@@ -74,7 +74,7 @@ Whether or not the address was swapped by malware or whether the message was spo
 
 Alternatively, the message could say
 
-![Hey Bob, join our group "cypherpunks" under group ID "2de6sbn1tCH4R" with David and Eric](images/0_threat_model/group_id_based_exfiltration.png)
+![Hey Bob, join our group "cypherpunks" under group ID "2de6sbn1tCH4R" with David and Eric](images/0_threat_model/group_id_based_exfiltration.jpg)
 
 but the group ID is in reality a chunk of the Local Key. As group IDs are only four bytes, this method requires repeating the attack eight times. But the attacker has all the time in the world.
 
@@ -86,7 +86,7 @@ but the group ID is in reality a chunk of the Local Key. As group IDs are only f
 
 Similar to **Address Based Key Exfiltration** above, a malicious contact who has compromised the Receiver Program could send a carefully crafted malicious packet that is visible to the user as follows: 
 
-![Hey! Could you please hold on to this encryption key for me: 4113181911fea2c07d6690d9dafca4f7431bac82c6b0f7699712f53cec68bc14](images/0_threat_model/message_based_exfiltration.png)
+![Hey! Could you please hold on to this encryption key for me: 4113181911fea2c07d6690d9dafca4f7431bac82c6b0f7699712f53cec68bc14](images/0_threat_model/message_based_exfiltration.jpg)
 
 The visible encryption key could be the hexadecimal-encoded version of the Local Key. When the contact asks you to send it back, copying it to a response will leak the Local Key to the attacker. Like with Group IDs, this attack can also be done with shorter segments of the `Local Key`.
 

@@ -6,7 +6,7 @@ Every time Transmitter Program is launched, it exports your TFC profile(s) and c
 
 For TFC to work, the **Relay Setup Data** needs to be available for Relay Program. Since the **data diode** is not reliable data transfer mechanism, and since it prevents Relay Program from telling Transmitter it successfully received the data, you will have to confirm this by typing the  [confirmation code](15_security_design_14_data_diode_reliability#confirmation-codes) from the Relay Program into the Transmitter Program:
 
-![0_startup_relay_setup.png](images/3_relay_setup/0_startup_relay_setup.png)
+![0_startup_relay_setup.jpg](images/3_relay_setup/0_startup_relay_setup.jpg)
 
 > [!TIP]
 > If the Relay Program did not receive the **Relay Setup Data**, you can resend it with the <kbd>Resend&nbsp;Relay&nbsp;Setup&nbsp;Data</kbd> button on Transmitter Program.
@@ -24,15 +24,15 @@ Once you've relaunched the Relay Program, you can export the Relay Setup Data to
 
 1. Pressing the <kbd>Relay Setup</kbd> button in the <kbd>≡</kbd>-menu,
 
-![1_relay_setup_location.png](images/3_relay_setup/1_relay_setup_location.png)
+![1_relay_setup_location.jpg](images/3_relay_setup/1_relay_setup_location.jpg)
 
 
 2. Pressing the <kbd>Resend Relay Setup Data</kbd> button and authenticating if necessary, and
 
-![2_send_relay_setup_data_button.png](images/3_relay_setup/2_send_relay_setup_data_button.png)
+![2_send_relay_setup_data_button.jpg](images/3_relay_setup/2_send_relay_setup_data_button.jpg)
 
 3. Entering the confirmation code from Relay Program into Transmitter Program.
 
-![3_confirmation_code_input.png](images/3_relay_setup/3_confirmation_code_input.png)
+![3_confirmation_code_input.jpg](images/3_relay_setup/3_confirmation_code_input.jpg)
 
 This will allow Relay Program to relaunch the Onion Services.

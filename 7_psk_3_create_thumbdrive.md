@@ -42,7 +42,7 @@ The names will be used throughout the PSK documentation, so memorize them first.
 
 When Alice has selected the PSK exchange, the Transmitter Program first asks her to read the PSK Overview article. Once she's done, she presses the <kbd>Proceed</kbd> button to continue.
 
-![0_psk_warning.png](images/7_psk/thumb%20drives/0_psk_warning.png)
+![0_psk_warning.jpg](images/7_psk/thumb%20drives/0_psk_warning.jpg)
 
 >[!Note]
 >The PSK warning actually appears before the pending contact is uploaded to the Receiver Program. This is just to ensure the pending contact for PSK doesn't get created unless the user understands the procedure.
@@ -53,7 +53,7 @@ In the **Create PSK for Bob** screen, Alice enters and confirms the password tha
 
 She also makes sure the right-side radio button (`Removable media`) is selected.
 
-![1_alice_enters_pwd.png](images/7_psk/thumb%20drives/1_alice_enters_pwd.png)
+![1_alice_enters_pwd.jpg](images/7_psk/thumb%20drives/1_alice_enters_pwd.jpg)
 
 ### Automatically generated passphrase
 
@@ -61,7 +61,7 @@ TFC can also generate a passphrase for Alice. To do that, all she has to do is p
 
 Before proceeding, Alice will need to write down the password. To view the password, she must press the <kbd>Show</kbd> button. This shows a popover that has a contrast slider. She should adjust it just enough to be able to read it while writing it down.
 
-![2_alice_generates_password.png](images/7_psk/thumb%20drives/2_alice_generates_password.png)
+![2_alice_generates_password.jpg](images/7_psk/thumb%20drives/2_alice_generates_password.jpg)
 
 ## 13. Alice stores the PSK on a thumb drive
 
@@ -70,7 +70,7 @@ In this step, Alice
 2. Unseals the **export thumb drive** from its packaging and plugs it into her Source Computer.
 3. Clicks the <kbd>Browse</kbd> button and navigates to the thumb drive's mount directory.
 
-![3_alice_sets_psk_save_path.png](images/7_psk/thumb%20drives/3_alice_sets_psk_save_path.png)
+![3_alice_sets_psk_save_path.jpg](images/7_psk/thumb%20drives/3_alice_sets_psk_save_path.jpg)
 
 >[!Caution]
 >If at this point you make the mistake of plugging the new thumb drive into your Destination Computer instead of your Source Computer, you must assume that drive is now infected by your Destination Computer. You must **NOT** plug that thumb drive into the Source Computer to use it as the **export thumb drive**. If you do so, <span style="color: red; font-weight: bold">YOU MIGHT COMPROMISE YOUR ENDPOINT SECURITY!</span><br/>
@@ -96,7 +96,7 @@ In this step, Alice
 
 Next, Alice clicks the <kbd>Generate&nbsp;PSK</kbd> button to generate and store the PSK file on the thumb drive.
 
-![4_alice_clicks_generate.png](images/7_psk/thumb%20drives/4_alice_clicks_generate.png)
+![4_alice_clicks_generate.jpg](images/7_psk/thumb%20drives/4_alice_clicks_generate.jpg)
 
 
 ## 15. Alice enters the confirmation code
@@ -105,7 +105,7 @@ Once the PSK has been written to the thumb drive, her Transmitter Program will s
 
 The Transmitter Program requires Alice to enter the confirmation code to verify that the keys were successfully delivered to her Receiver Program.
 
-![5_alice_types_confirmation_code.png](images/7_psk/thumb%20drives/5_alice_types_confirmation_code.png)
+![5_alice_types_confirmation_code.jpg](images/7_psk/thumb%20drives/5_alice_types_confirmation_code.jpg)
 
 >[!Tip]
 >If the PSK key packet isn't received by the Receiver Program due to a packet drop, wait until the auto-resend timer reaches 00:00. The packet is then automatically resent to the Receiver Program.

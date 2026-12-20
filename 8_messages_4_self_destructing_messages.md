@@ -19,7 +19,7 @@ Self-destructing messages allow you to set a time at which the message is delete
 
 You can enable the self-destructing message timer from the Contact Settings, which opens when you click the contact's nickname in the conversation.
 
-![0_timer_location.png](images/8_messages/4_self_destructing_messages/0_timer_location.png)
+![0_timer_location.jpg](images/8_messages/4_self_destructing_messages/0_timer_location.jpg)
 
 ### The options
 
@@ -33,4 +33,4 @@ You can set the self-destruct timer to:
 
 The self-destruct timer can be viewed by right-clicking the message.
 
-![1_self_destruct_timer.png](images/8_messages/4_self_destructing_messages/1_self_destruct_timer.png)
+![1_self_destruct_timer.jpg](images/8_messages/4_self_destructing_messages/1_self_destruct_timer.jpg)

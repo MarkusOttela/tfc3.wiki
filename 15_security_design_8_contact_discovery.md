@@ -5,7 +5,7 @@
 
 This article discusses adding contacts and Relay-to-Relay communication with URL tokens.
 
-![10_contact_discovery.png](images/15_security_design/10_contact_discovery.png)
+![10_contact_discovery.jpg](images/15_security_design/10_contact_discovery.jpg)
 
 Before the user's TFC setup can exchange encrypted messages, files, or public keys (**TFC DATA** in the image above), it needs to connect to the recipient.
 
@@ -79,7 +79,7 @@ Before the user's TFC setup can exchange encrypted messages, files, or public ke
 
 By knowing the TFC address and the URL token, it's possible to observe the packets from the server with e.g. Tor Browser and a text editor:
 
-![11_tfc_packets.png](images/15_security_design/11_tfc_packets.png)
+![11_tfc_packets.jpg](images/15_security_design/11_tfc_packets.jpg)
 
 The variable-length packet adds to traffic analysis resistance by ensuring the length of TFC's server responses isn't divisible by the fixed packet length value. This is, of course, a data point in itself, but outside of masquerading as another Tor-only system, there isn't much that can be done about it.
 

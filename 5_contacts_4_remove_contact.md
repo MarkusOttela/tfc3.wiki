@@ -7,11 +7,11 @@ This article continues the article about blocking contacts. In the example of th
 
 To do that, she right-clicks the contact under **Conversations** and clicks the <kbd>Delete&nbsp;Contact</kbd> button.
 
-![0_context_menu.png](images/5_contacts/4_remove_contact/0_context_menu.png)
+![0_context_menu.jpg](images/5_contacts/4_remove_contact/0_context_menu.jpg)
 
 Next, in the `Delete contact` confirmation dialogue, she presses the <kbd>Delete contact</kbd> button.
 
-![1_confirmation_popover.png](images/5_contacts/4_remove_contact/1_confirmation_popover.png)
+![1_confirmation_popover.jpg](images/5_contacts/4_remove_contact/1_confirmation_popover.jpg)
 
 This deletes the contact.
 

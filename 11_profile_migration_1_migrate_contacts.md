@@ -45,25 +45,25 @@ Suppose Bob messes up and reveals the address of his profile for Alice while liv
 
 While not strictly necessary, it's a good idea not to rely solely on the automated message that will follow later. Bob lets Alice know in his own words.
 
-![0_bob_notifies_alice.png](images/11_profile_migration/change_address/0_bob_notifies_alice.png)
+![0_bob_notifies_alice.jpg](images/11_profile_migration/change_address/0_bob_notifies_alice.jpg)
 
 ## 2. Bob begins migration
 
 Bob right-clicks the profile, in this case `ForAlice`, and clicks the <kbd>Migrate&nbsp;Profile</kbd> button.
 
-![1_bob_begins_migration.png](images/11_profile_migration/migration/1_bob_begins_migration.png)
+![1_bob_begins_migration.jpg](images/11_profile_migration/migration/1_bob_begins_migration.jpg)
 
 ## 3. Bob selects the contacts he wants to migrate to a new profile
 
 In the **Select Contacts to Migrate** screen, Bob selects the addresses of the contacts he wants to migrate, presses the <kbd>OK</kbd> button, and authenticates if necessary.
 
-![2_bob_selects_contacts.png](images/11_profile_migration/migration/2_bob_selects_contacts.png)
+![2_bob_selects_contacts.jpg](images/11_profile_migration/migration/2_bob_selects_contacts.jpg)
 
 ## 4. Bob selects the new profile
 
 In this case, Bob wants to keep Alice in a separate profile. Bob creates a new profile, `ForAlice2`, and presses the <kbd>OK</kbd> button. If necessary, he authenticates to create the profile.
 
-![4_bob_types_new_profile_name.png](images/11_profile_migration/migration/4_bob_types_new_profile_name.png)
+![4_bob_types_new_profile_name.jpg](images/11_profile_migration/migration/4_bob_types_new_profile_name.jpg)
 
 Alice then receives Bob's migration request and [updates Bob's TFC address](11_profile_migration_2_change_address).
 
@@ -73,13 +73,13 @@ Once Alice has updated Bob's TFC address to match his new profile, Bob receives 
 
 Bob then presses the **Complete Migration** button in his Transmitter Program and authenticates if necessary.
 
-![5_bob_receives_migration_response.png](images/11_profile_migration/migration/5_bob_receives_migration_response.png)
+![5_bob_receives_migration_response.jpg](images/11_profile_migration/migration/5_bob_receives_migration_response.jpg)
 
 ## 6. Bob types the first confirmation code into the Transmitter Program
 
 To ensure Bob doesn't migrate Alice to the new profile too soon, his Transmitter Program expects Bob to type the confirmation code from the received migration response.
 
-![6_bob_types_first_confirmation_code.png](images/11_profile_migration/migration/6_bob_types_first_confirmation_code.png)
+![6_bob_types_first_confirmation_code.jpg](images/11_profile_migration/migration/6_bob_types_first_confirmation_code.jpg)
 
 >[!Note]
 >TFC uses three-character confirmation codes for migration requests to ensure very large migrations don't run out of unique per-contact codes.
@@ -88,13 +88,13 @@ To ensure Bob doesn't migrate Alice to the new profile too soon, his Transmitter
 
 Next, Bob's Transmitter Program will update the TFC profile associated with Alice in the Transmitter and Receiver Programs. To ensure the update command makes it across, the Receiver Program also displays a confirmation code that Bob types into his Transmitter Program.
 
-![7_bob_types_second_confirmation_ode.png](images/11_profile_migration/migration/7_bob_types_second_confirmation_ode.png)
+![7_bob_types_second_confirmation_ode.jpg](images/11_profile_migration/migration/7_bob_types_second_confirmation_ode.jpg)
 
 ## 8. Bob deletes the old profile
 
 Once Alice has been migrated, Bob completes the migration for the rest of the contacts to different profiles or [deletes them](5_contacts_4_remove_contact). Once the profile is empty, Bob right-clicks the profile, clicks the <kbd>Delete&nbsp;Profile</kbd> button, and authenticates if necessary.
 
-![8_bob_deletes_the_old_profile.png](images/11_profile_migration/migration/8_bob_deletes_the_old_profile.png)
+![8_bob_deletes_the_old_profile.jpg](images/11_profile_migration/migration/8_bob_deletes_the_old_profile.jpg)
 
 >[!Note]
 >Whether this is strictly necessary depends on whether Bob is getting rid of the profile or just wants to move Alice to some other profile, e.g. for group conversations or to just reduce the number of profiles. Since, in this case, the TFC address for the profile had leaked, he deletes it to plug the leak.
@@ -103,6 +103,6 @@ Once Alice has been migrated, Bob completes the migration for the rest of the co
 
 Finally, since the `ForAlice2` name is not pretty, Bob right-clicks the new profile and clicks the <kbd>Profile&nbsp;Settings</kbd> button. Then, in the Profile Settings dialogue, he updates the profile name to `ForAlice` and presses the <kbd>Save</kbd> button.
 
-![9_bob_renames_the_new_profile.png](images/11_profile_migration/migration/9_bob_renames_the_new_profile.png)
+![9_bob_renames_the_new_profile.jpg](images/11_profile_migration/migration/9_bob_renames_the_new_profile.jpg)
 
 This completes the migration.

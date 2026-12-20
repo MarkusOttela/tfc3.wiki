@@ -14,11 +14,11 @@ Traffic masking is an optional metadata privacy feature that hides
 
 To enable traffic masking, click the square-wave icon in the conversation.
 
-![0_traffic_masking_button.png](images/13_misc/8_traffic_masking/0_traffic_masking_button.png)
+![0_traffic_masking_button.jpg](images/13_misc/8_traffic_masking/0_traffic_masking_button.jpg)
 
 Next, click the <kbd>Enable</kbd> button.
 
-![1_enable_dialog.png](images/13_misc/8_traffic_masking/1_enable_dialog.png)
+![1_enable_dialog.jpg](images/13_misc/8_traffic_masking/1_enable_dialog.jpg)
 
 ## Traffic masking message queueing
 
@@ -29,14 +29,14 @@ As traffic masking causes constant traffic, to avoid overloading the Tor network
 
 Because of the slowdown, the Transmitter Program won't send messages to the contact immediately. While the message is waiting, a white **X** appears next to the message. Clicking it will cancel the queued message.
 
-![2_queued_message.png](images/13_misc/8_traffic_masking/2_queued_message.png)
+![2_queued_message.jpg](images/13_misc/8_traffic_masking/2_queued_message.jpg)
 
 When the message has been sent from the Source Computer, the **X** button disappears.
 
-![3_sent_message.png](images/13_misc/8_traffic_masking/3_sent_message.png)
+![3_sent_message.jpg](images/13_misc/8_traffic_masking/3_sent_message.jpg)
 
 ## File transfer
 
 Sending a file during traffic masking splits the file into small chunks sent in place of messages and noise packets. File transmission this way is **very** slow. To prevent you from wasting hours or days, Transmitter Program gives you an estimate of file delivery time. Note that as the inter-packet delay of traffic masking is randomized, the delivery estimate may not be accurate.
 
-![4_file_preview.png](images/13_misc/8_traffic_masking/4_file_preview.png)
+![4_file_preview.jpg](images/13_misc/8_traffic_masking/4_file_preview.jpg)

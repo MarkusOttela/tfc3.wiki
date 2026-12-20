@@ -20,10 +20,10 @@ TFC allows exchanging encrypted PSKs in two ways: printouts and thumb drives. Of
 >This section continues from `step 11` of the **Contact Discovery** section, where the Receiver Program has added the addresses as pending contacts. The URL token derivation and usage to obtain **TFC DATA** happen in the background and are ignored here.
 
 PSK Exchange with PSK printouts
-![13_psk_printouts.png](images/15_security_design/13_psk_printouts.png)
+![13_psk_printouts.jpg](images/15_security_design/13_psk_printouts.jpg)
 
 PSK Exchange with thumb drives
-![14_psk_thumb_drives.png](images/15_security_design/14_psk_thumb_drives.png)
+![14_psk_thumb_drives.jpg](images/15_security_design/14_psk_thumb_drives.jpg)
 
 >[!NOTE]
 >In the explanation below, a single quote `'` is used to denote data from the contact.

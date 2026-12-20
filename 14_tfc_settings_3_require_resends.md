@@ -17,7 +17,7 @@ To demonstrate this, we will use the Local Testing version with data diode simul
 
 Alice writes a message `Hi Bob!` in her Transmitter Program. Before she sends it, we set the data diode simulator to drop the packet.
 
-![0_alice_writes_message.png](images/14_tfc_settings/require_resends/0_alice_writes_message.png)
+![0_alice_writes_message.jpg](images/14_tfc_settings/require_resends/0_alice_writes_message.jpg)
 
 Nothing will happen because the packet never makes it to the Relay Program.
 
@@ -35,21 +35,21 @@ When Alice clicks the diode symbols in the Transmitter Program and the Relay Pro
 
 This means that Alice **MUST** manually resend packet `1011` before other received packets are sent onward.
 
-![1_alice_writes_second_message.png](images/14_tfc_settings/require_resends/1_alice_writes_second_message.png)
+![1_alice_writes_second_message.jpg](images/14_tfc_settings/require_resends/1_alice_writes_second_message.jpg)
 
 
 ## 3. Alice resends the packet
 
 To resend the packet Alice finds the packet in the Transmitter Program's packet list and presses its in-ine <kbd>Resend</kbd> button.
 
-![2_alice_observes_received_packets_on_relay_program.png](images/14_tfc_settings/require_resends/2_alice_observes_received_packets_on_relay_program.png)
+![2_alice_observes_received_packets_on_relay_program.jpg](images/14_tfc_settings/require_resends/2_alice_observes_received_packets_on_relay_program.jpg)
 
 
 ## 4. Once the missing packet is resent, messages flow normally
 
 As can be seen here, once the missing packet was resent, the errors were corrected, and the messages were delivered onward to the contact and Alice's Receiver Program.
 
-![3_once_missing_packet_is_recent_messages_flow_normally.png](images/14_tfc_settings/require_resends/3_once_missing_packet_is_recent_messages_flow_normally.png)
+![3_once_missing_packet_is_recent_messages_flow_normally.jpg](images/14_tfc_settings/require_resends/3_once_missing_packet_is_recent_messages_flow_normally.jpg)
 
 
 ## Resend aids
@@ -64,10 +64,10 @@ You can use <kbd>Ctrl</kbd> and <kbd>Shift</kbd> modifiers to select packets:
 
 Pressing <kbd>Resend&nbsp;Selected</kbd> allows resending all selected packets.
 
-![4_resend_selected.png](images/14_tfc_settings/require_resends/4_resend_selected.png)
+![4_resend_selected.jpg](images/14_tfc_settings/require_resends/4_resend_selected.jpg)
 
 ### Resend range
 
 Pressing the <kbd>Resend&nbsp;Range</kbd> button allows you to specify the first and last packets of a range of dropped packets. The `Resend Range` popover will tell you which and how many packets will be resent. Press <kbd>OK</kbd> to resend the specified range.
 
-![5_resend_range.png](images/14_tfc_settings/require_resends/5_resend_range.png)
+![5_resend_range.jpg](images/14_tfc_settings/require_resends/5_resend_range.jpg)

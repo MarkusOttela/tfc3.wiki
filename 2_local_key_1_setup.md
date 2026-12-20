@@ -58,14 +58,14 @@ critical initial setup step right the first time. That way, you don't have to go
 
 When the Local Key Setup opens, the Transmitter Program will display the setup window.
 
-![0_transmitter_program_initial_screen.png](images/2_local_key/0_transmitter_program_initial_screen.png)
+![0_transmitter_program_initial_screen.jpg](images/2_local_key/0_transmitter_program_initial_screen.jpg)
 
 
 ### 2. Set up the Transmitter Program's Protection Key contrast
 
 To keep the visible Protection Key safe from hidden cameras, move the accent-colored slider enough to make the zeroes used as placeholder values as dim as possible but still readable. When you're done, press the <kbd>Send&nbsp;Local&nbsp;Key</kbd> button. This will send the encrypted **Local Key** to the Receiver Program.
 
-![1_contrast_and_send_local_key_btn.png](images/2_local_key/1_contrast_and_send_local_key_btn.png)
+![1_contrast_and_send_local_key_btn.jpg](images/2_local_key/1_contrast_and_send_local_key_btn.jpg)
 
 
 ### 3. Receiver Program's initial screen
@@ -78,14 +78,14 @@ Once the Receiver Program receives the encrypted **Local Key**, it will display 
 >[!Tip]
 > If the Local Key isn't received by the Receiver Program due to packet loss, wait until the auto-resend timer reaches 00:00. The packet is then automatically resent to the Receiver Program.
 
-![2_receiver_program_initial_screen.png](images/2_local_key/2_receiver_program_initial_screen.png)
+![2_receiver_program_initial_screen.jpg](images/2_local_key/2_receiver_program_initial_screen.jpg)
 
 
 ### 4. Adjust the Receiver Program's contrast
 
 As with the Transmitter Program's slider, you should adjust the Receiver Program's Protection contrast slider to as low a value as possible while still being able to read the messages. This makes it much harder for hidden cameras to gain access to the screen. Changing the contrast will also affect the digits of the **Secure Numpad** on the left.
 
-![3_receiver_program_contrast.png](images/2_local_key/3_receiver_program_contrast.png)
+![3_receiver_program_contrast.jpg](images/2_local_key/3_receiver_program_contrast.jpg)
 
 
 ### 5. Enter the Protection Key into the Receiver
@@ -94,7 +94,7 @@ Read the Protection Key from the Transmitter Program's screen and enter it into 
 
 You **should** use the **Secure Numpad** and mouse to type the letters. This protects you from hardware keyloggers and cameras aimed at your keyboard. Since the numpad randomizes after every entered letter, it also protects against mouse-loggers. It also provides opportunistic [TEMPEST](https://en.wikipedia.org/wiki/Tempest_(codename))-style protection where the keyboard's cables would leak the Protection Key as electrical signals. If keyloggers and emissions are not part of your threat model, you can use the Destination Computer's keyboard instead. 
 
-![4_typing_clears_placeholders.png](images/2_local_key/4_typing_clears_placeholders.png)
+![4_typing_clears_placeholders.jpg](images/2_local_key/4_typing_clears_placeholders.jpg)
 
 
 ### 6. Typing aids
@@ -110,14 +110,14 @@ Typing the Protection Key can be difficult. TFC aids you by splitting the key in
 > [!Tip]
 > The **Qubes configuration** and **Local Testing configuration** of TFC allow you to copy the **Protection Key** from the Transmitter Program. For Qubes, you will need to press the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> combination to copy the **Protection Key** from the Source VM into the inter-VM clipboard. The dom0 notification should state that it copied 87 bytes of data to the clipboard. You can then press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> to paste the **Protection Key** into the Destination VM and then paste it into the Receiver Program with  <kbd>Ctrl</kbd>+<kbd>V</kbd>. 
 
-![5_invalid_protection_key_raises_checksum_error.png](images/2_local_key/5_invalid_protection_key_raises_checksum_error.png)
+![5_invalid_protection_key_raises_checksum_error.jpg](images/2_local_key/5_invalid_protection_key_raises_checksum_error.jpg)
 
 
 ### 7. Correctly typed key
 
 Once the key has been typed correctly, the Receiver Program will immediately hide the sensitive Protection Key. It will notify you about the key having been entered correctly, and it will give you the **confirmation code** (in this case, **a2**).
 
-![6_correctly_typed_protection_key.png](images/2_local_key/6_correctly_typed_protection_key.png)
+![6_correctly_typed_protection_key.jpg](images/2_local_key/6_correctly_typed_protection_key.jpg)
 
 
 ### 8. Confirmation code input
@@ -127,7 +127,7 @@ The **confirmation code** is entered into the Transmitter Program's input box (h
 > [!Tip]
 > If you accidentally press the **confirmation code** input box too early and hide the Protection Key, you can bring it back into view by moving the slider back to the desired low-contrast value.
 
-![7_confirmation_code_input.png](images/2_local_key/7_confirmation_code_input.png)
+![7_confirmation_code_input.jpg](images/2_local_key/7_confirmation_code_input.jpg)
 
 ### 9. Completed Local Key exchange
 
@@ -136,7 +136,7 @@ Once you've typed the confirmation code, the Transmitter Program will notify you
 * send an encrypted command to the Receiver Program that does the same.
 
 
-![8_confirmation_code_ok.png](images/2_local_key/8_confirmation_code_ok.png)
+![8_confirmation_code_ok.jpg](images/2_local_key/8_confirmation_code_ok.jpg)
 
 > [!Tip]
 > The Receiver Program will dismiss the **Local Key Setup** window on any subsequent command, so don't worry if it stays there due to packet loss.
@@ -159,7 +159,7 @@ TFC's data diode is intended to be used with `USB-to-TTL serial cables`. For bre
 * a bundle of 1-pin DuPont connectors (in which case we'll call it a `loose-pin adapter`), or
 * a single-row 6-pin DuPont connector (in which case we'll call it a `fixed-pin adapter`).
 
-![usb_to_ttl_serial_cable_types.png](images/shared/usb_to_ttl_serial_cable_types.png)
+![usb_to_ttl_serial_cable_types.jpg](images/shared/usb_to_ttl_serial_cable_types.jpg)
  <sup>[Left image by Simon Monk](https://learn.adafruit.com/assets/3118), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).</sup>
 
 Whether the adapter is loose-pin or fixed-pin determines which of the methods below can be used.

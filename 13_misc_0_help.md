@@ -10,7 +10,7 @@
 
 In case you're reading this from TFC's GitHub Wiki, you should know that the help articles of TFC can also be viewed via the Transmitter Program by clicking the <kbd>Help</kbd> button in the <kbd>≡</kbd> menu.
 
-![0_help_location.png](images/13_misc/0_help/0_help_location.png)
+![0_help_location.jpg](images/13_misc/0_help/0_help_location.jpg)
 
 The help in the Transmitter Program allows you to click on images to open them in full screen, and you can zoom in by scrolling with the mouse wheel or touchpad while holding the <kbd>Ctrl</kbd> key. Clicking the full-screen image closes it.
 

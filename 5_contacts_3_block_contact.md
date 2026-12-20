@@ -16,7 +16,7 @@ In our example, Bob becomes a nuisance and Alice wants to block them. To block B
 2. Right-clicks the conversation titled `Bob`, and
 3. Clicks the <kbd>Block&nbsp;Contact</kbd> button.
 
-![0_block_from_context_menu.png](images/5_contacts/3_block_contact/0_block_from_context_menu.png)
+![0_block_from_context_menu.jpg](images/5_contacts/3_block_contact/0_block_from_context_menu.jpg)
 
 Alternatively, the contact can be blocked from the **Contact Details**:
 
@@ -24,11 +24,11 @@ Alternatively, the contact can be blocked from the **Contact Details**:
 2. Enable the Block contact toggle so it says `Contact is blocked`
 3. Click the <kbd>Save</kbd> button.
 
-![1_block_from_contact_settings.png](images/5_contacts/3_block_contact/1_block_from_contact_settings.png)
+![1_block_from_contact_settings.jpg](images/5_contacts/3_block_contact/1_block_from_contact_settings.jpg)
 
 When your contact is blocked, then can not message you, and you can not message them:
 
-![2_blocked_contact.png](images/5_contacts/3_block_contact/2_blocked_contact.png)
+![2_blocked_contact.jpg](images/5_contacts/3_block_contact/2_blocked_contact.jpg)
 
 >[!Note]
 >TFC does not wait for the contact to receive your pending messages or files before applying the block. It will remove any data you've queued for them immediately.
@@ -39,7 +39,7 @@ When your contact is blocked, then can not message you, and you can not message 
 >**Blocking contacts this way reveals that you've blocked them.**
 >
 >This happens because when you block someone, you (again) stop fetching messages from them. But your contact can still use, e.g., Tor Browser to check if you're online by connecting to your profile:
->![3_tor_browser_reveals_server_is_online.png](images/5_contacts/3_block_contact/3_tor_browser_reveals_server_is_online.png)
+>![3_tor_browser_reveals_server_is_online.jpg](images/5_contacts/3_block_contact/3_tor_browser_reveals_server_is_online.jpg)
 >
 >If the contact notices their messages to you aren't being fetched but their Tor Browser can connect to your TFC profile and retrieve the hex-string from the "front page", it reveals you've blocked them. Next, we'll show how to fix this.
 
@@ -50,18 +50,18 @@ Suppose Alice wants to block Bob in a way where he can't distinguish between Ali
 
 Unless Bob shares groups with Alice, all Alice needs to do is take the profile `ForBob` offline. To do that, she first right-clicks the profile and then clicks the <kbd>Take&nbsp;Profile&nbsp;Offline</kbd> button.
 
-![4_take_profile_offline.png](images/5_contacts/3_block_contact/4_take_profile_offline.png)
+![4_take_profile_offline.jpg](images/5_contacts/3_block_contact/4_take_profile_offline.jpg)
 
 To make the setting permanent, she needs to open **Profile Settings** by right-clicking the profile and clicking the <kbd>Profile&nbsp;Settings</kbd> button. In the Profile Settings, she then
 1. Turns off the `Bring Onion Service online upon login` setting,
 2. Disables all `Enabled` toggles to ensure scheduling rules don't bring the Onion Service online automatically, and
 3. Presses the <kbd>Save</kbd> button.
 
-![5_turn_off_scheduling.png](images/5_contacts/3_block_contact/5_turn_off_scheduling.png)
+![5_turn_off_scheduling.jpg](images/5_contacts/3_block_contact/5_turn_off_scheduling.jpg)
 
 With the profile `ForBob` now offline, Bob can no longer connect to Alice's profile with Tor Browser to check if Alice is using TFC because the server Bob used is no longer online:
 
-![6_tor_browser_shows_service_offline.png](images/5_contacts/3_block_contact/6_tor_browser_shows_service_offline.png)
+![6_tor_browser_shows_service_offline.jpg](images/5_contacts/3_block_contact/6_tor_browser_shows_service_offline.jpg)
 
 >[!Warning]
 >If Bob is a member of other profiles Alice is part of, Alice will need to turn those profiles off as well. As there is no practical reason to have a second per-contact profile for Bob (unless Alice and Bob have had per-topic chats), it is likely that if Bob exists on other profiles, those profiles are used for an identity shared with multiple users and often groups. If Alice also had Bob in the profile `Knitting Club`, Alice must [migrate](11_profile_migration_1_migrate_contacts) all her contacts into a new Bob-free profile and then also bring the profile for the knitting club offline. Note that `Knitting Club` being offline doesn't affect other users, as it's just a name Alice gave one of her identities.

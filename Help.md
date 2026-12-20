@@ -92,7 +92,7 @@ You should think of the Source Computer, Networked Computer, and Destination Com
 * From your Networker to contacts' Networker over WiFi/Ethernet, and
 * From Networker to Destination Computer via another **waterfall**.
 
-![](images/15_security_design/waterfall_security.png)
+![](images/15_security_design/waterfall_security.jpg)
 
 
 > [!Important]

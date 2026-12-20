@@ -12,7 +12,7 @@ Commands and message keys need to be encrypted before delivery, and in such a ca
 
 The following image describes how the local key is delivered from the Source Computer to the Destination Computer.
 
-![8_local_key.png](images/15_security_design/8_local_key.png)
+![8_local_key.jpg](images/15_security_design/8_local_key.jpg)
 
 1. The Transmitter Program generates three 256-bit symmetric keys: local key **K<sub>L</sub>**, local header key **K<sub>LH</sub>**, and local key protection key **K<sub>P</sub>**. It also generates a one-byte-long confirmation code **cc**.
 
@@ -71,7 +71,7 @@ Adjusting the contrast slider also affects the numpad's digits to make visual co
 
 It's also possible to deliver the Local Key by routing the packet directly from Source Computer to Destination Computer. This prevents an infected Networker from ever learning the ciphertext, which further improves the Local Key setup security.
 
-![9_local_key_nc_bypass.png](images/15_security_design/9_local_key_nc_bypass.png)
+![9_local_key_nc_bypass.jpg](images/15_security_design/9_local_key_nc_bypass.jpg)
 
 This can be done with two different methods, depending on whether the USB-to-TTL adapter's pins that connect to the data diode circuit board can be individually manipulated.
 

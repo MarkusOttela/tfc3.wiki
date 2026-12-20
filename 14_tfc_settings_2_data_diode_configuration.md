@@ -7,11 +7,11 @@
 
 The serial interfaces can be adjusted by first clicking the button with the diode symbol in the Transmitter Program:
 
-![0_packet_log_location.png](images/14_tfc_settings/data_diode_configuration/0_packet_log_location.png)
+![0_packet_log_location.jpg](images/14_tfc_settings/data_diode_configuration/0_packet_log_location.jpg)
 
 Next, click the <kbd>Configure&nbsp;Data&nbsp;Diode</kbd> button.
 
-![1_configure_data_diode.png](images/14_tfc_settings/data_diode_configuration/1_configure_data_diode.png)
+![1_configure_data_diode.jpg](images/14_tfc_settings/data_diode_configuration/1_configure_data_diode.jpg)
 
 In the **Configure Data Diode** menu, you can
   * Assign names to the interfaces (optional).
@@ -19,17 +19,17 @@ In the **Configure Data Diode** menu, you can
   * Change the serial interface device.
   * Add new interfaces by clicking the <kbd>+</kbd> button at the bottom.
 
-![2_add_second_interface.png](images/14_tfc_settings/data_diode_configuration/2_add_second_interface.png)
+![2_add_second_interface.jpg](images/14_tfc_settings/data_diode_configuration/2_add_second_interface.jpg)
 
 Once you've specified the data diodes, press the <kbd>Save</kbd> button.
 
-![3_save_changes.png](images/14_tfc_settings/data_diode_configuration/3_save_changes.png)
+![3_save_changes.jpg](images/14_tfc_settings/data_diode_configuration/3_save_changes.jpg)
 
 >[!Note]
 >While the serial interface settings are not related to Qubes-isolated or Local Testing configurations, they have been taken into account in the Local Testing layout with data diode simulators.
 >
 >After adding more serial interfaces and saving changes, the data diode simulator will display the new data diodes as pill buttons. You can switch between diodes, arm packet drops, malform packets, and test stability.
->![4_second_diode_visible.png](images/14_tfc_settings/data_diode_configuration/4_second_diode_visible.png)
+>![4_second_diode_visible.jpg](images/14_tfc_settings/data_diode_configuration/4_second_diode_visible.jpg)
 
 
 ## Global serial interface settings

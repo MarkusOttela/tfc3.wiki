@@ -9,16 +9,16 @@ Everyone makes typos. Sometimes it's better to correct a previous message than t
 
 To edit a message, right-click it in the Transmitter Program and click the <kbd>Edit</kbd> button.
 
-![0_context_menu_button.png](images/8_messages/2_edit_message/0_context_menu_button.png)
+![0_context_menu_button.jpg](images/8_messages/2_edit_message/0_context_menu_button.jpg)
 
 Type the corrected version of the message in the message input box and press the <kbd>Submit&nbsp;Edit</kbd> button.
 
-![1_editing_message_content.png](images/8_messages/2_edit_message/1_editing_message_content.png)
+![1_editing_message_content.jpg](images/8_messages/2_edit_message/1_editing_message_content.jpg)
 
 The edited message will show the status text `Edited`.
 
-![2_edited_message_in_chat.png](images/8_messages/2_edit_message/2_edited_message_in_chat.png)
+![2_edited_message_in_chat.jpg](images/8_messages/2_edit_message/2_edited_message_in_chat.jpg)
 
 Clicking the `Edited` text will open the history of edits for that message.
 
-![3_edit_history.png](images/8_messages/2_edit_message/3_edit_history.png)
+![3_edit_history.jpg](images/8_messages/2_edit_message/3_edit_history.jpg)

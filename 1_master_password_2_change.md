@@ -6,11 +6,11 @@ Changing your master password will fully re-encrypt all databases with new key. 
 
 You can change your master password by clicking the <kbd>Change&nbsp;Master&nbsp;Password</kbd> button in the <kbd>≡</kbd>-menu. 
 
-![4_change_pwd_location.png](images/1_master_password/4_change_pwd_location.png)
+![4_change_pwd_location.jpg](images/1_master_password/4_change_pwd_location.jpg)
 
 Next, type the current master password, the new master password twice, and press the <kbd>OK</kbd> button.
 
-![5_change_pwd_popover.png](images/1_master_password/5_change_pwd_popover.png)
+![5_change_pwd_popover.jpg](images/1_master_password/5_change_pwd_popover.jpg)
 
 
 >[!Tip]

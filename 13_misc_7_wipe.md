@@ -21,8 +21,8 @@ Wipe is an emergency command people in precarious positions can use to quickly w
 
 The wipe is initiated by clicking the <kbd>Wipe&nbsp;TFC&nbsp;Data</kbd> button in the <kbd>≡</kbd> menu and authenticating if necessary.
 
-![0_wipe_location.png](images/13_misc/7_wipe/0_wipe_location.png)
+![0_wipe_location.jpg](images/13_misc/7_wipe/0_wipe_location.jpg)
 
 After authentication, you need to confirm the wipe by pressing the <kbd>Wipe</kbd> button.
 
-![1_wipe_confirmation.png](images/13_misc/7_wipe/1_wipe_confirmation.png)
+![1_wipe_confirmation.jpg](images/13_misc/7_wipe/1_wipe_confirmation.jpg)
