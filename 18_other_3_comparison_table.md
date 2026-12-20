@@ -20,7 +20,7 @@ Note that this is a snapshot that won't necessarily be continuously updated. Las
 >| [Signal](https://signal.org/)                        | 8.37.0  | 2026/12/03           | 2026/12/10 - 2026/12/12 |
 >| [Telegram](https://telegram.org/)                    | 7.5.2   | 2026/12/08           | 2026/12/10 - 2026/12/12 |
 >
->If you are an author of the project listed here and spot a mistake or the information isn't up-to-date, please open a ticket to help us ensure the comparison remains fair and accurate.
+>If you are an author of a project listed here and spot a mistake or the information isn't up-to-date, please open a ticket to help us ensure the comparison remains fair and accurate.
 
 
 >[!Note]
